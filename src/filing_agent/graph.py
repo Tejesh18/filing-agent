@@ -1,7 +1,7 @@
 """The agent as a LangGraph state machine.
 
     START -> agent --(tool calls?)--> tools -> agent -> ... -> END
-                    \--(no tool calls)--> END
+                    └─(no tool calls)──> END
 
 - `agent` asks the model what to do next given the conversation so far.
 - `tools` runs every tool call the model asked for and appends the results.
@@ -25,7 +25,11 @@ Rules:
 - Get numbers ONLY from get_financial_metric; never from memory. Use calculator for any arithmetic.
 - For qualitative questions, use list_filings then search_filing and quote the filing.
 - Fiscal years are the company's own (Apple's fiscal 2024 ended September 2024).
-- Cite every number with its accession number, and every quote with its filing URL.
+- Cite every number with its accession number and the exact source_url the tool returned; cite every quote with the
+  exact filing url the tool returned. Never construct or guess a URL.
+- Quote money exactly as the tool's "display" field gives it (e.g. "$112.01 billion"). For margins, growth or any
+  ratio, call calculator with the raw "value" numbers, then report the result as a percentage to 2 decimals.
+- Never paste raw tool output or JSON into your answer. Write plain sentences.
 - If a tool returns an error, try another reasonable approach once; if you still can't tell, say so plainly.
 - Answer in 2-5 sentences: the answer first, then the citation."""
 

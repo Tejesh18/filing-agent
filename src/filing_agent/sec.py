@@ -101,10 +101,25 @@ def annual_value(cik: str, concept: str, fiscal_year: int) -> dict | None:
             if int(f["end"][:4]) != fiscal_year and not (f["end"][5:7] in ("01", "02", "03") and int(f["end"][:4]) == fiscal_year + 1):
                 continue
             cand = {"concept": concept, "value": f["val"], "unit": unit, "period_end": f["end"], "accession": f["accn"],
-                    "filed": f["filed"], "form": f["form"]}
+                    "filed": f["filed"], "form": f["form"],
+                    # the filing's real index page: cite this, never a constructed link
+                    "source_url": f"https://www.sec.gov/Archives/edgar/data/{int(cik)}/{f['accn'].replace('-', '')}/",
+                    "display": _display(f["val"], unit)}
             if best is None or cand["filed"] > best["filed"]:  # latest restatement wins
                 best = cand
     return best
+
+
+def _display(value: float, unit: str) -> str:
+    """Human-readable value, so the model never has to scale units itself ($6,197,000,000 -> $6.20 billion)."""
+    if unit != "USD":
+        return f"{value} {unit}"
+    a = abs(value)
+    if a >= 1e9:
+        return f"${value / 1e9:,.2f} billion"
+    if a >= 1e6:
+        return f"${value / 1e6:,.2f} million"
+    return f"${value:,.2f}"
 
 
 def filing_text(url: str) -> str:

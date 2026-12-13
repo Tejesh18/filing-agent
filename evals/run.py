@@ -32,9 +32,15 @@ def numbers(text: str) -> list[float]:
     return out
 
 
+JSON_BLOB = re.compile(r"\{[^{}]*\}")
+REAL_LINK = re.compile(r"https://www\.sec\.gov/Archives/edgar/data/\d+/\d{18}/")
+
+
 def score(case: dict, answer: str) -> bool:
+    """Strict: pasted tool output doesn't count as an answer, and only real EDGAR archive links count as citations."""
+    answer = JSON_BLOB.sub(" ", answer)
     if case["kind"] == "citation":
-        return "sec.gov" in answer and ('"' in answer or "“" in answer)
+        return bool(REAL_LINK.search(answer)) and ('"' in answer or "“" in answer)
     exp, tol = case["expected"], case["tolerance"]
     if case["kind"] == "percent":
         return any(abs(v - exp) <= tol for v in numbers(answer))
@@ -55,7 +61,7 @@ def main() -> None:
         except Exception as e:  # noqa: BLE001 - one failure never stops the run
             ans, calls, tok = f"ERROR: {e.__class__.__name__}: {e}", [], 0
         row = {"id": c["id"], "kind": c["kind"], "correct": score(c, ans),
-               "cited": bool(re.search(r"\d{10}-\d{2}-\d{6}|sec\.gov", ans)), "tool_calls": len(calls),
+               "cited": bool(REAL_LINK.search(ans)), "tool_calls": len(calls),
                "tokens": tok, "seconds": round(time.time() - t0, 1), "answer": ans}
         rows.append(row)
         print(f"{'✅' if row['correct'] else '❌'} {c['id']:<14} tools={row['tool_calls']:<2} {row['seconds']:>5}s  {ans[:90]!r}",
