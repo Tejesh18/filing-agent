@@ -38,8 +38,12 @@ class State(TypedDict):
 
 
 def make_model():
-    """Groq (free tier) by default; FILING_AGENT_MODEL=anthropic switches to Claude."""
-    if os.environ.get("FILING_AGENT_MODEL", "groq") == "anthropic":
+    """local (Qwen3-8B on Apple Silicon, no key) unless a provider is chosen: FILING_AGENT_MODEL=groq | anthropic."""
+    choice = os.environ.get("FILING_AGENT_MODEL") or ("groq" if os.environ.get("GROQ_API_KEY") else "local")
+    if choice == "local":
+        from .local import ChatLocalQwen
+        return ChatLocalQwen()
+    if choice == "anthropic":
         from langchain_anthropic import ChatAnthropic
         return ChatAnthropic(model=os.environ.get("ANTHROPIC_MODEL", "claude-sonnet-5-5"), temperature=0)
     from langchain_groq import ChatGroq
