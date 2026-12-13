@@ -1,14 +1,20 @@
 # filing-agent
 
-A LangGraph agent that answers questions about U.S. public companies from their SEC filings, with an
-evaluation suite that checks every number against the SEC's own XBRL data.
+A LangGraph agent that answers questions about U.S. public companies from their SEC filings, and an evaluation
+suite that checks every answer against the SEC's own XBRL data. It runs **fully local** on Apple Silicon
+(Qwen3-8B via MLX, no API key) or on Groq / Claude with one environment variable.
 
 ```
-$ uv run filing-agent "What was Apple's revenue in fiscal 2025, and how much did it grow?"
-Apple's fiscal 2025 revenue was $416.2 billion, up 6.43% from $391.0 billion in fiscal 2024
-(10-K, accession 0000320193-26-000026).
-[4 steps · tools: find_company → get_financial_metric → get_financial_metric → calculator]
+$ uv run filing-agent "What was NVIDIA's net profit margin in fiscal 2025?"
+NVIDIA's net profit margin in fiscal 2025 was **55.85%**.
+
+Source: [NVIDIA 10-K filing for fiscal 2025](https://www.sec.gov/Archives/edgar/data/1045810/000104581026000021/).
+
+[3 steps · tools: find_company → financial_ratio · 3943 tokens]
 ```
+
+**Results (25 questions, strict scoring, local Qwen3-8B):** accuracy went from **84% → 96%** and real citations
+from **20% → 80%** over three versions, each driven by what the evals showed was failing.
 
 ## How it works
 
@@ -20,12 +26,15 @@ START → agent ──(tool calls?)──► tools ──► agent ──► …
 - **`graph.py`**: a LangGraph `StateGraph`. The `agent` node asks the model what to do next; the `tools` node runs the
   calls it asked for and appends the results; a conditional edge loops until the model answers. A step budget stops
   runaway loops and forces an answer with what it has.
-- **`tools.py`**: five tools: `find_company` (ticker → CIK), `get_financial_metric` (one annual number from XBRL,
-  trying the different tags companies use), `list_filings`, `search_filing` (relevant passages from a 10-K) and a safe
+- **`tools.py`**: six tools: `find_company` (ticker → CIK), `get_financial_metric` (one annual number from XBRL,
+  trying the different tags companies use, with a ready-formatted value and the real filing link), `financial_ratio`
+  (margins and growth computed exactly), `list_filings`, `search_filing` (relevant passages from a 10-K) and a safe
   `calculator` (parses arithmetic; never `eval`s code). Tools never raise: errors come back as data so the agent can
   recover.
 - **`sec.py`**: SEC EDGAR client with a disk cache, polite rate limiting and retries.
-- **Guardrails**: numbers only from tools, math only through the calculator, `search_filing` refuses non-sec.gov URLs
+- **`local.py`**: a LangChain chat model over Qwen3-8B on MLX with native tool calling (Qwen's chat template in,
+  `<tool_call>` blocks parsed back into LangChain tool calls), so the whole agent runs offline on a Mac.
+- **Guardrails**: numbers only from tools, math only through tools (`financial_ratio`, `calculator`), `search_filing` refuses non-sec.gov URLs
   (so a document can't steer the agent elsewhere), and every number must be cited with its accession number.
 
 ## Evaluation
@@ -35,15 +44,27 @@ answers come straight from XBRL. `evals/run.py` runs the agent on all of them an
 calls, tokens and latency; every run is saved so versions can be compared. With `LANGSMITH_TRACING=true`, each run's
 full trajectory is in LangSmith.
 
-| Version | Accuracy | Cited | Avg tool calls | Avg tokens | Notes |
+| Version | What changed | Accuracy | Real citations | Avg tool calls | Avg time |
 |---|---|---|---|---|---|
-| v1 | _run evals_ | | | | baseline |
+| v1 | Baseline: 5 tools, ReAct-style loop | 84% | 20% | 3.0 | 21.7 s |
+| v2 | Tools return real filing links and pre-formatted values; stricter prompt | 76% | 72% | 2.6 | 28.7 s |
+| v3 | `financial_ratio` tool computes margins and growth exactly | **96%** | **80%** | **2.4** | 24.7 s |
+
+What the runs taught:
+- **v1:** the model invented source URLs (it knew the accession number but guessed the link) and mis-scaled units
+  ("$6,197 billion" instead of million). Scoring had been lenient too: raw tool JSON pasted into an answer counted as
+  correct, so scoring now ignores pasted JSON and only counts real `sec.gov/Archives` links.
+- **v2:** citations and units were fixed, but every margin question failed: the 8B model fetched one number and
+  guessed the other.
+- **v3:** deterministic work moved into a tool. The model decides *what* to compute; code does the math.
+
+The remaining miss: Salesforce's risk-factor answer linked the right filing but paraphrased the risk instead of quoting it.
 
 ## Run it
 
 ```bash
-cp .env.example .env        # add a free Groq key (and a LangSmith key for tracing)
-uv sync
+uv sync                     # runs locally on Apple Silicon out of the box (downloads Qwen3-8B-4bit once)
+cp .env.example .env        # optional: GROQ_API_KEY or FILING_AGENT_MODEL=anthropic, LangSmith tracing
 set -a; . ./.env; set +a
 uv run filing-agent "What was NVIDIA's net income in fiscal 2025?"
 uv run python evals/run.py  # full eval
