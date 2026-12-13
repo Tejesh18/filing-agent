@@ -1,5 +1,11 @@
 # filing-agent
 
+[![tests](https://github.com/Tejesh18/filing-agent/actions/workflows/tests.yml/badge.svg)](https://github.com/Tejesh18/filing-agent/actions/workflows/tests.yml)
+![accuracy](https://img.shields.io/badge/eval_accuracy-96%25-2ea44f)
+![citations](https://img.shields.io/badge/real_citations-80%25-2ea44f)
+![runs locally](https://img.shields.io/badge/runs-locally_on_Apple_Silicon-555)
+![license](https://img.shields.io/badge/license-MIT-blue)
+
 A LangGraph agent that answers questions about U.S. public companies from their SEC filings, and an evaluation
 suite that checks every answer against the SEC's own XBRL data. It runs **fully local** on Apple Silicon
 (Qwen3-8B via MLX, no API key) or on Groq / Claude with one environment variable.
@@ -18,9 +24,13 @@ from **20% → 80%** over three versions, each driven by what the evals showed w
 
 ## How it works
 
-```
-START → agent ──(tool calls?)──► tools ──► agent ──► … ──► END
-              └─(no tool calls)──────────────────────────► END
+```mermaid
+flowchart LR
+    Q([question]) --> A[agent<br/>LLM decides next step]
+    A -- tool calls --> T[tools<br/>find_company · get_financial_metric<br/>financial_ratio · list_filings<br/>search_filing · calculator]
+    T -- results --> A
+    A -- answer + citations --> E([END])
+    T <--> S[(SEC EDGAR<br/>XBRL · filings<br/>disk cache)]
 ```
 
 - **`graph.py`**: a LangGraph `StateGraph`. The `agent` node asks the model what to do next; the `tools` node runs the
