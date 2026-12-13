@@ -4,7 +4,7 @@ version = "0.1.0"
 description = "LangGraph agent that answers questions about U.S. public companies from SEC filings, with an XBRL-checked eval suite"
 readme = "README.md"
 authors = [
-    { name = "Tejesh Annavarapu", email = "tejeshannavarapu1804@gmail.com" }
+    { name = "Tejesh Annavarapu" }
 ]
 requires-python = ">=3.12"
 dependencies = [
