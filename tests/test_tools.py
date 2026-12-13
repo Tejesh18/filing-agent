@@ -2,7 +2,7 @@
 import json
 
 from evals.run import numbers, score
-from filing_agent.tools import calculator, search_filing
+from filing_agent.tools import calculator, financial_ratio, search_filing
 
 
 def test_calculator_is_exact_and_safe():
@@ -19,3 +19,10 @@ def test_number_parsing_and_scoring():
     case = {"kind": "number", "expected": 416161000000, "tolerance": 0.01}
     assert score(case, "Revenue was $416.2 billion (accession 0000320193-26-000026).")
     assert not score(case, "Revenue was $391 billion.")
+
+
+def test_financial_ratio_matches_sec_data():
+    r = json.loads(financial_ratio.invoke({"cik": "0000320193", "kind": "margin", "fiscal_year": 2025}))
+    assert abs(r["percent"] - 26.92) < 0.01
+    g = json.loads(financial_ratio.invoke({"cik": "0000320193", "kind": "growth", "fiscal_year": 2025, "metric": "revenue"}))
+    assert abs(g["percent"] - 6.43) < 0.01

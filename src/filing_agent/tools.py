@@ -80,6 +80,41 @@ def search_filing(url: str, query: str) -> str:
     return _ok({"url": url, "passages": passages} if passages else {"error": "no passage matches that query"})
 
 
+def _metric(cik: str, metric: str, year: int):
+    for concept in CONCEPTS.get(metric.lower().strip(), []):
+        v = sec.annual_value(cik, concept, int(year))
+        if v:
+            return v
+    return None
+
+
+@tool
+def financial_ratio(cik: str, kind: str, fiscal_year: int, metric: str = "net income") -> str:
+    """Compute a ratio exactly from XBRL data, so you never do this math yourself.
+    kind="margin": metric / revenue for fiscal_year (metric: net income or operating income), as a percent.
+    kind="growth": percent change of metric (e.g. revenue) from fiscal_year-1 to fiscal_year.
+    Returns the result plus both inputs with their source filings."""
+    kind = kind.lower().strip()
+    try:
+        if kind == "margin":
+            num, den = _metric(cik, metric, fiscal_year), _metric(cik, "revenue", fiscal_year)
+            if not (num and den):
+                return _ok({"error": f"missing {metric if not num else 'revenue'} for fiscal {fiscal_year}"})
+            pct = num["value"] / den["value"] * 100
+            return _ok({"kind": "margin", "metric": metric, "fiscal_year": fiscal_year, "percent": round(pct, 2),
+                        "numerator": num, "denominator": den})
+        if kind == "growth":
+            new, old = _metric(cik, metric, fiscal_year), _metric(cik, metric, int(fiscal_year) - 1)
+            if not (new and old):
+                return _ok({"error": f"missing {metric} for fiscal {fiscal_year if not new else int(fiscal_year) - 1}"})
+            pct = (new["value"] - old["value"]) / old["value"] * 100
+            return _ok({"kind": "growth", "metric": metric, "from": int(fiscal_year) - 1, "to": fiscal_year,
+                        "percent": round(pct, 2), "current": new, "previous": old})
+    except Exception as e:  # noqa: BLE001
+        return _ok({"error": f"SEC request failed: {e.__class__.__name__}"})
+    return _ok({"error": "kind must be 'margin' or 'growth'"})
+
+
 _OPS = {ast.Add: operator.add, ast.Sub: operator.sub, ast.Mult: operator.mul, ast.Div: operator.truediv,
         ast.Pow: operator.pow, ast.USub: operator.neg}
 
@@ -106,4 +141,4 @@ def calculator(expression: str) -> str:
         return _ok({"error": f"bad expression: {e}"})
 
 
-TOOLS = [find_company, get_financial_metric, list_filings, search_filing, calculator]
+TOOLS = [find_company, get_financial_metric, financial_ratio, list_filings, search_filing, calculator]
