@@ -22,6 +22,14 @@ Source: [NVIDIA 10-K filing for fiscal 2025](https://www.sec.gov/Archives/edgar/
 **Results (25 questions, strict scoring, local Qwen3-8B):** accuracy went from **84% → 96%** and real citations
 from **20% → 80%** over three versions, each driven by what the evals showed was failing.
 
+## Why I built it
+
+I work at an institutional brokerage, where everything revolves around research on public companies, and a number
+is only useful if you can show where it came from. When I pointed an LLM at SEC filings, it answered confidently and
+was often wrong: it invented source links and mis-scaled units. So I built an agent that has to get every number from
+the SEC's own data and cite the filing, plus an eval suite that checks each answer against XBRL, and let the failures
+drive each version.
+
 ## How it works
 
 ```mermaid
