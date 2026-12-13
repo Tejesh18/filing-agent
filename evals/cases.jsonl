@@ -1,0 +1,25 @@
+{"id": "AAPL-ni", "question": "What was Apple's net income in fiscal 2025?", "kind": "number", "expected": 112010000000, "tolerance": 0.01}
+{"id": "AAPL-rev", "question": "What was Apple's total revenue in fiscal 2025?", "kind": "number", "expected": 416161000000, "tolerance": 0.01}
+{"id": "AAPL-growth", "question": "By what percent did Apple's revenue grow from fiscal 2024 to fiscal 2025?", "kind": "percent", "expected": 6.43, "tolerance": 0.3}
+{"id": "AAPL-margin", "question": "What was Apple's net profit margin in fiscal 2025?", "kind": "percent", "expected": 26.92, "tolerance": 0.3}
+{"id": "AAPL-risk", "question": "What does Apple's latest 10-K say is a key risk to its business? Quote it.", "kind": "citation", "expected": null}
+{"id": "MSFT-ni", "question": "What was Microsoft's net income in fiscal 2025?", "kind": "number", "expected": 101832000000, "tolerance": 0.01}
+{"id": "MSFT-rev", "question": "What was Microsoft's total revenue in fiscal 2025?", "kind": "number", "expected": 281724000000, "tolerance": 0.01}
+{"id": "MSFT-growth", "question": "By what percent did Microsoft's revenue grow from fiscal 2024 to fiscal 2025?", "kind": "percent", "expected": 14.93, "tolerance": 0.3}
+{"id": "MSFT-margin", "question": "What was Microsoft's net profit margin in fiscal 2025?", "kind": "percent", "expected": 36.15, "tolerance": 0.3}
+{"id": "MSFT-risk", "question": "What does Microsoft's latest 10-K say is a key risk to its business? Quote it.", "kind": "citation", "expected": null}
+{"id": "NVDA-ni", "question": "What was NVIDIA's net income in fiscal 2025?", "kind": "number", "expected": 72880000000, "tolerance": 0.01}
+{"id": "NVDA-rev", "question": "What was NVIDIA's total revenue in fiscal 2025?", "kind": "number", "expected": 130497000000, "tolerance": 0.01}
+{"id": "NVDA-growth", "question": "By what percent did NVIDIA's revenue grow from fiscal 2024 to fiscal 2025?", "kind": "percent", "expected": 114.2, "tolerance": 0.3}
+{"id": "NVDA-margin", "question": "What was NVIDIA's net profit margin in fiscal 2025?", "kind": "percent", "expected": 55.85, "tolerance": 0.3}
+{"id": "NVDA-risk", "question": "What does NVIDIA's latest 10-K say is a key risk to its business? Quote it.", "kind": "citation", "expected": null}
+{"id": "JPM-ni", "question": "What was JPMorgan Chase's net income in fiscal 2025?", "kind": "number", "expected": 57048000000, "tolerance": 0.01}
+{"id": "JPM-rev", "question": "What was JPMorgan Chase's total revenue in fiscal 2025?", "kind": "number", "expected": 182447000000, "tolerance": 0.01}
+{"id": "JPM-growth", "question": "By what percent did JPMorgan Chase's revenue grow from fiscal 2024 to fiscal 2025?", "kind": "percent", "expected": 2.75, "tolerance": 0.3}
+{"id": "JPM-margin", "question": "What was JPMorgan Chase's net profit margin in fiscal 2025?", "kind": "percent", "expected": 31.27, "tolerance": 0.3}
+{"id": "JPM-risk", "question": "What does JPMorgan Chase's latest 10-K say is a key risk to its business? Quote it.", "kind": "citation", "expected": null}
+{"id": "CRM-ni", "question": "What was Salesforce's net income in fiscal 2025?", "kind": "number", "expected": 6197000000, "tolerance": 0.01}
+{"id": "CRM-rev", "question": "What was Salesforce's total revenue in fiscal 2025?", "kind": "number", "expected": 37895000000, "tolerance": 0.01}
+{"id": "CRM-growth", "question": "By what percent did Salesforce's revenue grow from fiscal 2024 to fiscal 2025?", "kind": "percent", "expected": 8.72, "tolerance": 0.3}
+{"id": "CRM-margin", "question": "What was Salesforce's net profit margin in fiscal 2025?", "kind": "percent", "expected": 16.35, "tolerance": 0.3}
+{"id": "CRM-risk", "question": "What does Salesforce's latest 10-K say is a key risk to its business? Quote it.", "kind": "citation", "expected": null}
