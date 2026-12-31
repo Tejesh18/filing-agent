@@ -6,9 +6,12 @@
 ![runs locally](https://img.shields.io/badge/runs-locally_on_Apple_Silicon-555)
 ![license](https://img.shields.io/badge/license-MIT-blue)
 
-A LangGraph agent that answers questions about U.S. public companies from their SEC filings, and an evaluation
-suite that checks every answer against the SEC's own XBRL data. It runs **fully local** on Apple Silicon
-(Qwen3-8B via MLX, no API key) or on Groq / Claude with one environment variable.
+Ask a question about any U.S. public company and get an answer from its SEC filings, with every number checked
+against the SEC's own XBRL data and every quote checked word for word against the filing. It runs **fully local**
+on Apple Silicon (Qwen3-8B via MLX, no API key) or on Groq / Claude with one environment variable.
+
+**Live: [Cyber 8-K Tracker](https://tejesh18.github.io/filing-agent/)**, every material cybersecurity incident a
+public company has reported to the SEC, built with this tool.
 
 ```
 $ uv run filing-agent "What was NVIDIA's net profit margin in fiscal 2025?"
@@ -52,6 +55,8 @@ the SEC's own data and cite the filing, plus an eval suite that checks each answ
 drive each version.
 
 ## How it works
+
+Under the hood it is a LangGraph tool-calling loop with SEC-specific tools:
 
 ```mermaid
 flowchart LR
