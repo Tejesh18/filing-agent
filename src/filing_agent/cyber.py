@@ -273,8 +273,8 @@ def main() -> None:
     load_env()
     limit = int(sys.argv[sys.argv.index("--limit") + 1]) if "--limit" in sys.argv else None
     rows = redate() if "--redate" in sys.argv else build(limit)
+    # docs/index.html is the site itself (static); it reads docs/cyber_8k.json, so only the data is refreshed
     OUT_HTML.parent.mkdir(exist_ok=True)
-    OUT_HTML.write_text(page(rows))
     (OUT_HTML.parent / "cyber_8k.json").write_text(json.dumps(rows, indent=1))
     print(json.dumps(summary(rows)))
 
