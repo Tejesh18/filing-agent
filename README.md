@@ -22,6 +22,27 @@ Source: [NVIDIA 10-K filing for fiscal 2025](https://www.sec.gov/Archives/edgar/
 **Results (25 questions, strict scoring, local Qwen3-8B):** accuracy went from **84% → 96%** and real citations
 from **20% → 80%** over three versions, each driven by what the evals showed was failing.
 
+## Every material cyber incident on Form 8-K
+
+Since 18 December 2023, a public company must file an 8-K under **Item 1.05** within four business days of deciding
+a cyber incident is material. `filing_agent.cyber` finds every such filing with EDGAR full-text search, has the
+model read each Item 1.05 section, and keeps a fact only if the model's supporting quote appears **word for word** in
+the filing.
+
+**[Browse all 62 filings →](https://tejesh18.github.io/filing-agent/)** (hover any value to see its quote)
+
+- 35 filings say when the company discovered the incident; the median time from discovery to filing was
+  **5 business days**, and 15 filed within four.
+- The longest gaps include AT&T (60 business days) and F5 (48); both filings say the Department of Justice
+  determined a delay in disclosure was warranted.
+- Follow-up 8-Ks ("As previously disclosed...") and filings that give only the date an attack began are labeled
+  and kept out of the median.
+
+```
+uv run python -m filing_agent.cyber           # rebuild data/cyber_8k.json and docs/index.html
+uv run python -m filing_agent.cyber --redate  # recount delays without re-reading
+```
+
 ## Why I built it
 
 I work at an institutional brokerage, where everything revolves around research on public companies, and a number

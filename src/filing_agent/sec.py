@@ -19,8 +19,19 @@ from pathlib import Path
 import httpx
 
 CACHE = Path(os.environ.get("FILING_AGENT_CACHE", Path(__file__).resolve().parents[2] / "data" / "cache"))
-UA = os.environ.get("SEC_USER_AGENT", "filing-agent/0.1 personal research project")
 _last = [0.0]
+
+
+class SecBlocked(RuntimeError):
+    """SEC refused the request: it requires a User-Agent with your name and a contact email."""
+
+
+def _ua() -> str:
+    ua = os.environ.get("SEC_USER_AGENT", "").strip()
+    if "@" not in ua:
+        raise SecBlocked('SEC requires a contact in the User-Agent. Set SEC_USER_AGENT="Your Name you@example.com" '
+                         "(in .env or your shell).")
+    return ua
 
 
 def _get(url: str, as_json: bool = True):
@@ -35,8 +46,11 @@ def _get(url: str, as_json: bool = True):
         if wait > 0:
             time.sleep(wait)
         _last[0] = time.time()
-        r = httpx.get(url, headers={"User-Agent": UA, "Accept-Encoding": "gzip, deflate"}, timeout=30,
+        r = httpx.get(url, headers={"User-Agent": _ua(), "Accept-Encoding": "gzip, deflate"}, timeout=30,
                       follow_redirects=True)
+        if "Undeclared Automated Tool" in r.text[:2000]:  # SEC's block page comes back as 200 or 403
+            raise SecBlocked("SEC blocked the request as an undeclared automated tool. Set SEC_USER_AGENT to your "
+                             'name and a real contact email, e.g. "Jane Doe jane@example.com".')
         if r.status_code == 200:
             key.write_text(r.text)
             return r.json() if as_json else r.text
@@ -64,21 +78,80 @@ def cik_for(query: str) -> tuple[str, str] | None:
     return None
 
 
-def filings(cik: str, form: str = "10-K", limit: int = 5) -> list[dict]:
-    """Most recent filings of one form type, newest first, with a link to the main document."""
+# 8-K item numbers -> what they mean (Form 8-K General Instructions)
+ITEMS = {
+    "1.01": "Entry into a Material Definitive Agreement", "1.02": "Termination of a Material Definitive Agreement",
+    "1.03": "Bankruptcy or Receivership", "1.05": "Material Cybersecurity Incidents",
+    "2.01": "Completion of Acquisition or Disposition of Assets", "2.02": "Results of Operations and Financial Condition",
+    "2.03": "Creation of a Direct Financial Obligation", "2.05": "Costs Associated with Exit or Disposal Activities",
+    "2.06": "Material Impairments", "3.01": "Notice of Delisting or Failure to Satisfy a Listing Rule",
+    "3.02": "Unregistered Sales of Equity Securities", "4.01": "Changes in Registrant's Certifying Accountant",
+    "4.02": "Non-Reliance on Previously Issued Financial Statements", "5.01": "Changes in Control of Registrant",
+    "5.02": "Departure or Appointment of Directors or Officers", "5.03": "Amendments to Articles or Bylaws",
+    "5.07": "Submission of Matters to a Vote of Security Holders", "7.01": "Regulation FD Disclosure",
+    "8.01": "Other Events", "9.01": "Financial Statements and Exhibits",
+}
+
+
+def _items(raw: str) -> list[str]:
+    return [f"{i} {ITEMS.get(i, '')}".strip() for i in (raw or "").split(",") if i]
+
+
+def filings(cik: str, form: str = "10-K", limit: int = 5, item: str = "") -> list[dict]:
+    """Most recent filings of one form type, newest first, with a link to the main document.
+    For 8-Ks each filing lists its items (e.g. "1.05 Material Cybersecurity Incidents"); item= keeps only those."""
     sub = _get(f"https://data.sec.gov/submissions/CIK{cik}.json")
     recent = sub["filings"]["recent"]
     out = []
     for i, f in enumerate(recent["form"]):
         if f != form:
             continue
+        raw = (recent.get("items") or [""] * len(recent["form"]))[i]
+        if item and item not in raw.split(","):
+            continue
         acc = recent["accessionNumber"][i]
         doc = recent["primaryDocument"][i]
-        out.append({"form": f, "filed": recent["filingDate"][i], "period": recent["reportDate"][i], "accession": acc,
-                    "url": f"https://www.sec.gov/Archives/edgar/data/{int(cik)}/{acc.replace('-', '')}/{doc}"})
+        row = {"form": f, "filed": recent["filingDate"][i], "period": recent["reportDate"][i], "accession": acc,
+               "url": f"https://www.sec.gov/Archives/edgar/data/{int(cik)}/{acc.replace('-', '')}/{doc}"}
+        if raw:
+            row["items"] = _items(raw)
+        out.append(row)
         if len(out) >= limit:
             break
     return out
+
+
+def search_all(query: str, forms: str = "8-K", start: str = "", end: str = "", item: str = "") -> list[dict]:
+    """EDGAR full-text search across every company (filings since 2001). Dates are YYYY-MM-DD.
+    item= keeps only filings that report that 8-K item (e.g. "1.05"). Amendments and exhibits are left out."""
+    from urllib.parse import urlencode
+    params = {"q": f'"{query}"' if " " in query and not query.startswith('"') else query, "forms": forms}
+    if start or end:
+        params.update(dateRange="custom", startdt=start or "2001-01-01", enddt=end or time.strftime("%Y-%m-%d"))
+    out, seen = [], set()
+    for page in range(0, 1000, 100):
+        try:
+            data = _get("https://efts.sec.gov/LATEST/search-index?" + urlencode({**params, "from": page}))
+        except RuntimeError:
+            if not page:
+                raise
+            break  # SEC's search stops serving deep pages of very broad queries: keep what we have
+        hits = data.get("hits", {}).get("hits", [])
+        for h in hits:
+            src = h["_source"]
+            acc, _, doc = h["_id"].partition(":")
+            if src.get("form") != forms.split(",")[0] or acc in seen:
+                continue  # 8-K/A amendments and duplicate exhibits of the same filing
+            if item and item not in (src.get("items") or []):
+                continue
+            seen.add(acc)
+            cik = int(src["ciks"][0])
+            out.append({"company": re.sub(r"\s+\(CIK.*", "", src["display_names"][0]).strip(), "cik": f"{cik:010d}",
+                        "filed": src["file_date"], "accession": acc, "items": _items(",".join(src.get("items") or [])),
+                        "url": f"https://www.sec.gov/Archives/edgar/data/{cik}/{acc.replace('-', '')}/{doc}"})
+        if len(hits) < 100:
+            break
+    return sorted(out, key=lambda r: r["filed"], reverse=True)
 
 
 def annual_value(cik: str, concept: str, fiscal_year: int) -> dict | None:

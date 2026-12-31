@@ -1,0 +1,2948 @@
+[
+ {
+  "company": "Alphabet Inc.  (GOOG, GOOGL, GOOGM, GOOGN)",
+  "cik": "0001652044",
+  "filed": "2026-12-29",
+  "accession": "0001652044-26-000091",
+  "items": [
+   "1.05 Material Cybersecurity Incidents"
+  ],
+  "url": "https://www.sec.gov/Archives/edgar/data/1652044/000165204426000091/goog-20261224.htm",
+  "facts": {
+   "incident_date": {
+    "value": "December 24 and 25, 2026",
+    "quote": "On December 24 and 25, 2026, Google LLC (\u201cGoogle\u201d), a subsidiary of Alphabet Inc. (Alphabet\u201d), experienced a cyber intrusion into a standalone cloud testing environment hosting Gemini models."
+   },
+   "discovered_date": {
+    "value": "not stated",
+    "quote": ""
+   },
+   "what_happened": {
+    "value": "An attacker exploited a vulnerability involving an employee credential to obtain copies of code from versions of two AI models.",
+    "quote": "The attacker exploited a vulnerability involving an employee credential to obtain copies of code from versions of two widely available AI models - Gemini 4 Hydrogen and Gemini 4 Carbon."
+   },
+   "data_taken": {
+    "value": "not stated",
+    "quote": ""
+   },
+   "customer_data": {
+    "value": "no",
+    "quote": "There are no signs of model tampering, insider involvement, or unauthorized access to customer, user, or training data."
+   },
+   "ransomware": {
+    "value": "not stated",
+    "quote": ""
+   },
+   "operations_disrupted": {
+    "value": "no",
+    "quote": "Google has seen no indication that the perpetrator accessed its other models \u2013 including its unreleased, next-generation offerings, and its products and operations continue to operate normally."
+   },
+   "law_enforcement": {
+    "value": "yes",
+    "quote": "Google is working with law enforcement to investigate the incident and to identify the attacker."
+   }
+  },
+  "days_to_file": 5,
+  "business_days_to_file": 3,
+  "delay_from": "incident"
+ },
+ {
+  "company": "INTERNATIONAL BANCSHARES CORP  (IBOC)",
+  "cik": "0000315709",
+  "filed": "2026-12-08",
+  "accession": "0001104659-26-135614",
+  "items": [
+   "1.05 Material Cybersecurity Incidents"
+  ],
+  "url": "https://www.sec.gov/Archives/edgar/data/315709/000110465926135614/iboc-20261202x8k.htm",
+  "facts": {
+   "incident_date": {
+    "value": "November 25, 2026",
+    "quote": "Based on the Company\u2019s investigation to date, it believes that the threat actor gained unauthorized access to certain Bank information held in the offsite cloud account beginning on or about November 25, 2026"
+   },
+   "discovered_date": {
+    "value": "November 26, 2026",
+    "quote": "The Company became aware of the Incident after receiving communications from the threat actor claiming to have obtained such customer information and demanding money in exchange for not publicly disclosing it."
+   },
+   "what_happened": {
+    "value": "A third-party threat actor impersonated Company personnel to gain unauthorized access to Bank customer information held in an offsite cloud account, leading to data exfiltration.",
+    "quote": "The Incident resulted from the threat actor\u2019s sophisticated social engineering tactics involving the impersonation of Company personnel in communications with a Company employee in an attempt to gain unauthorized access to Bank and customer information."
+   },
+   "data_taken": {
+    "value": "not stated",
+    "quote": ""
+   },
+   "customer_data": {
+    "value": "not stated",
+    "quote": ""
+   },
+   "ransomware": {
+    "value": "not stated",
+    "quote": ""
+   },
+   "operations_disrupted": {
+    "value": "no",
+    "quote": "The Incident did not affect or involve the Bank\u2019s core operating systems; therefore, the Bank\u2019s operations were not impacted by the Incident."
+   },
+   "law_enforcement": {
+    "value": "yes",
+    "quote": "the Company also notified federal law enforcement and will fully cooperate with their inquiries."
+   }
+  },
+  "days_to_file": 12,
+  "business_days_to_file": 8,
+  "delay_from": "discovered"
+ },
+ {
+  "company": "AGCO CORP /DE  (AGCO)",
+  "cik": "0000880266",
+  "filed": "2026-12-07",
+  "accession": "0001104659-26-135257",
+  "items": [
+   "1.05 Material Cybersecurity Incidents"
+  ],
+  "url": "https://www.sec.gov/Archives/edgar/data/880266/000110465926135257/agco-20261206x8k.htm",
+  "facts": {
+   "incident_date": {
+    "value": "not stated",
+    "quote": ""
+   },
+   "discovered_date": {
+    "value": "November 15, 2026",
+    "quote": "On November 15, 2026 , AGCO Corporation (\u201cAGCO\u201d or the \u201cCompany\u201d) detected unauthorized access by a third party to certain business and manufacturing systems of PTx"
+   },
+   "what_happened": {
+    "value": "Unauthorized access by a third party to certain business and manufacturing systems of PTx",
+    "quote": "AGCO Corporation (\u201cAGCO\u201d or the \u201cCompany\u201d) detected unauthorized access by a third party to certain business and manufacturing systems of PTx"
+   },
+   "data_taken": {
+    "value": "not stated",
+    "quote": ""
+   },
+   "customer_data": {
+    "value": "not stated",
+    "quote": ""
+   },
+   "ransomware": {
+    "value": "not stated",
+    "quote": ""
+   },
+   "operations_disrupted": {
+    "value": "yes",
+    "quote": "As a result of the incident, operations at certain PTx facilities are temporarily unavailable, and the Company\u2019s ability to fulfill certain PTx orders is currently impacted"
+   },
+   "law_enforcement": {
+    "value": "yes",
+    "quote": "The Company has also notified law enforcement and the appropriate insurance carriers"
+   }
+  },
+  "days_to_file": 22,
+  "business_days_to_file": 16,
+  "delay_from": "discovered"
+ },
+ {
+  "company": "Park Dental Partners, Inc.  (PARK)",
+  "cik": "0002069604",
+  "filed": "2026-10-13",
+  "accession": "0001104659-26-115541",
+  "items": [
+   "1.05 Material Cybersecurity Incidents"
+  ],
+  "url": "https://www.sec.gov/Archives/edgar/data/2069604/000110465926115541/park-20261007x8k.htm",
+  "facts": {
+   "incident_date": {
+    "value": "August 28, 2026",
+    "quote": "As previously reported, on August 28, 2026 , Park Dental Partners, Inc. (\u201cCompany\u201d) identified unauthorized access to its computer network."
+   },
+   "discovered_date": {
+    "value": "August 28, 2026",
+    "quote": "As previously reported, on August 28, 2026 , Park Dental Partners, Inc. (\u201cCompany\u201d) identified unauthorized access to its computer network."
+   },
+   "what_happened": {
+    "value": "Unauthorized access to the company's computer network occurred, leading to unauthorized acquisition of data.",
+    "quote": "The investigation has determined that data was subject to unauthorized acquisition as a result of the incident."
+   },
+   "data_taken": {
+    "value": "yes",
+    "quote": "The investigation has determined that data was subject to unauthorized acquisition as a result of the incident."
+   },
+   "customer_data": {
+    "value": "not stated",
+    "quote": ""
+   },
+   "ransomware": {
+    "value": "not stated",
+    "quote": ""
+   },
+   "operations_disrupted": {
+    "value": "not stated",
+    "quote": ""
+   },
+   "law_enforcement": {
+    "value": "yes",
+    "quote": "The Company promptly initiated its incident response protocols, engaged external cybersecurity experts and forensic specialists and notified law enforcement."
+   }
+  },
+  "days_to_file": null,
+  "business_days_to_file": null,
+  "delay_from": "follow-up"
+ },
+ {
+  "company": "Astrana Health, Inc.  (ASTH)",
+  "cik": "0001083446",
+  "filed": "2026-09-23",
+  "accession": "0001104659-26-109813",
+  "items": [
+   "1.05 Material Cybersecurity Incidents"
+  ],
+  "url": "https://www.sec.gov/Archives/edgar/data/1083446/000110465926109813/asth-20260922x8k.htm",
+  "facts": {
+   "incident_date": {
+    "value": "not stated",
+    "quote": ""
+   },
+   "discovered_date": {
+    "value": "not stated",
+    "quote": ""
+   },
+   "what_happened": {
+    "value": "Threat actors attempted to gain unauthorized access to the company's systems through social engineering by impersonating company personnel and spoofing the company's phone number.",
+    "quote": "The incident involved a series of social engineering attempts in which threat actors, impersonating Company personnel and spoofing the Company\u2019s main corporate telephone number, contacted certain employees in an effort to obtain unauthorized access to Company systems."
+   },
+   "data_taken": {
+    "value": "yes",
+    "quote": "Based on the current status of the Company\u2019s ongoing investigation, the Company believes that certain private and/or confidential information maintained on the Company\u2019s servers has been accessed and/or acquired without authorization."
+   },
+   "customer_data": {
+    "value": "not stated",
+    "quote": ""
+   },
+   "ransomware": {
+    "value": "not stated",
+    "quote": ""
+   },
+   "operations_disrupted": {
+    "value": "not stated",
+    "quote": ""
+   },
+   "law_enforcement": {
+    "value": "yes",
+    "quote": "The Company\u2019s cybersecurity team detected and responded to the unauthorized activity, launched an investigation, engaged a leading third-party cybersecurity and digital forensics firm, notified law enforcement, and is notifying state and federal regulators, and payer partners."
+   }
+  },
+  "days_to_file": null,
+  "business_days_to_file": null,
+  "delay_from": null
+ },
+ {
+  "company": "BOSTON SCIENTIFIC CORP  (BSX)",
+  "cik": "0000885725",
+  "filed": "2026-09-08",
+  "accession": "0000885725-26-000059",
+  "items": [
+   "1.05 Material Cybersecurity Incidents"
+  ],
+  "url": "https://www.sec.gov/Archives/edgar/data/885725/000088572526000059/bsx-20260907.htm",
+  "facts": {
+   "incident_date": {
+    "value": "not stated",
+    "quote": ""
+   },
+   "discovered_date": {
+    "value": "August 26, 2026",
+    "quote": "As previously disclosed in a Current Report on Form 8-K filed on August 26, 2026 with the Securities and Exchange Commission, on August 25, 2026, Boston Scientific Corporation (the \u201c Company \u201d) identified a cybersecurity incident that affected certain of its information technology systems and result"
+   },
+   "what_happened": {
+    "value": "Unauthorized activity on the company's systems caused a network outage affecting access to certain operating systems and business applications, impacting the company's ability to manufacture and process and ship customer orders.",
+    "quote": "The incident involved unauthorized activity on certain of the Company\u2019s systems that resulted in a network outage affecting access to certain operating systems and business applications, which impacted the Company\u2019s ability to manufacture as well as process and ship customer orders."
+   },
+   "data_taken": {
+    "value": "not stated",
+    "quote": ""
+   },
+   "customer_data": {
+    "value": "yes",
+    "quote": "which impacted the Company\u2019s ability to manufacture as well as process and ship customer orders."
+   },
+   "ransomware": {
+    "value": "not stated",
+    "quote": ""
+   },
+   "operations_disrupted": {
+    "value": "yes",
+    "quote": "resulted in a global disruption to the Company\u2019s operations."
+   },
+   "law_enforcement": {
+    "value": "not stated",
+    "quote": ""
+   }
+  },
+  "days_to_file": null,
+  "business_days_to_file": null,
+  "delay_from": "follow-up"
+ },
+ {
+  "company": "Park Dental Partners, Inc.  (PARK)",
+  "cik": "0002069604",
+  "filed": "2026-09-01",
+  "accession": "0001104659-26-104300",
+  "items": [
+   "1.05 Material Cybersecurity Incidents",
+   "9.01 Financial Statements and Exhibits"
+  ],
+  "url": "https://www.sec.gov/Archives/edgar/data/2069604/000110465926104300/park-20260828x8k.htm",
+  "facts": {
+   "incident_date": {
+    "value": "not stated",
+    "quote": ""
+   },
+   "discovered_date": {
+    "value": "August 28, 2026",
+    "quote": "On August 28, 2026 , Park Dental Partners, Inc. (\u201cwe\u201d or the \u201cCompany\u201d) identified unauthorized access to its computer network."
+   },
+   "what_happened": {
+    "value": "Unauthorized access to the company's computer network occurred",
+    "quote": "Park Dental Partners, Inc. (\u201cwe\u201d or the \u201cCompany\u201d) identified unauthorized access to its computer network."
+   },
+   "data_taken": {
+    "value": "not stated",
+    "quote": ""
+   },
+   "customer_data": {
+    "value": "yes",
+    "quote": "we are treating this as a reportable event. Security is a top priority for Park Dental Partners, Inc. and the Company continues to focus on protecting the privacy of personal and protected health information in our care"
+   },
+   "ransomware": {
+    "value": "not stated",
+    "quote": ""
+   },
+   "operations_disrupted": {
+    "value": "no",
+    "quote": "As of the date of this Current Report on Form 8-K, the incident has not materially disrupted the Company\u2019s operations"
+   },
+   "law_enforcement": {
+    "value": "not stated",
+    "quote": ""
+   }
+  },
+  "days_to_file": 4,
+  "business_days_to_file": 2,
+  "delay_from": "discovered"
+ },
+ {
+  "company": "Nutex Health Inc.  (NUTX)",
+  "cik": "0001479681",
+  "filed": "2026-08-31",
+  "accession": "0001628280-26-059602",
+  "items": [
+   "1.05 Material Cybersecurity Incidents"
+  ],
+  "url": "https://www.sec.gov/Archives/edgar/data/1479681/000162828026059602/nutx-20260831.htm",
+  "facts": {
+   "incident_date": {
+    "value": "not stated",
+    "quote": ""
+   },
+   "discovered_date": {
+    "value": "not stated",
+    "quote": ""
+   },
+   "what_happened": {
+    "value": "not stated",
+    "quote": ""
+   },
+   "data_taken": {
+    "value": "not stated",
+    "quote": ""
+   },
+   "customer_data": {
+    "value": "not stated",
+    "quote": ""
+   },
+   "ransomware": {
+    "value": "not stated",
+    "quote": ""
+   },
+   "operations_disrupted": {
+    "value": "not stated",
+    "quote": ""
+   },
+   "law_enforcement": {
+    "value": "not stated",
+    "quote": ""
+   }
+  },
+  "days_to_file": null,
+  "business_days_to_file": null,
+  "delay_from": null
+ },
+ {
+  "company": "AMGEN INC  (AMGN)",
+  "cik": "0000318154",
+  "filed": "2026-07-31",
+  "accession": "0000318154-26-000119",
+  "items": [
+   "1.05 Material Cybersecurity Incidents"
+  ],
+  "url": "https://www.sec.gov/Archives/edgar/data/318154/000031815426000119/amgn-20260729.htm",
+  "facts": {
+   "incident_date": {
+    "value": "July 2026",
+    "quote": "In July 2026, Amgen Inc. (the \"Company\") identified unauthorized activity involving data stored in cloud environments hosted by third-party cloud service providers."
+   },
+   "discovered_date": {
+    "value": "July 2026",
+    "quote": "In July 2026, Amgen Inc. (the \"Company\") identified unauthorized activity involving data stored in cloud environments hosted by third-party cloud service providers."
+   },
+   "what_happened": {
+    "value": "Unauthorized activity involving data stored in cloud environments hosted by third-party cloud service providers, leading to data exfiltration.",
+    "quote": "The Company has since learned that some of its data, including proprietary data, patient protected health information, and other information, has been exfiltrated from these cloud environments."
+   },
+   "data_taken": {
+    "value": "yes",
+    "quote": "The Company has since learned that some of its data, including proprietary data, patient protected health information, and other information, has been exfiltrated from these cloud environments."
+   },
+   "customer_data": {
+    "value": "yes",
+    "quote": "The Company has since learned that some of its data, including proprietary data, patient protected health information, and other information, has been exfiltrated from these cloud environments."
+   },
+   "ransomware": {
+    "value": "not stated",
+    "quote": ""
+   },
+   "operations_disrupted": {
+    "value": "no",
+    "quote": "To date, the Company has not identified any impact to its products, manufacturing operations, or financial reporting systems, or to the Company's ability to meet patient needs."
+   },
+   "law_enforcement": {
+    "value": "not stated",
+    "quote": ""
+   }
+  },
+  "days_to_file": null,
+  "business_days_to_file": null,
+  "delay_from": null
+ },
+ {
+  "company": "NAVIENT CORP  (JSM, NAVI)",
+  "cik": "0001593538",
+  "filed": "2026-07-02",
+  "accession": "0001140361-26-027441",
+  "items": [
+   "1.05 Material Cybersecurity Incidents"
+  ],
+  "url": "https://www.sec.gov/Archives/edgar/data/1593538/000114036126027441/ef20077249_8k.htm",
+  "facts": {
+   "incident_date": {
+    "value": "not stated",
+    "quote": ""
+   },
+   "discovered_date": {
+    "value": "June 8, 2026",
+    "quote": "Item 1.05 Material Cybersecurity Incidents On June 8, 2026, the Company became aware of a cybersecurity incident involving a third\u2011party law firm (the \u201cFirm\u201d) that provides services to the Company."
+   },
+   "what_happened": {
+    "value": "not stated",
+    "quote": ""
+   },
+   "data_taken": {
+    "value": "not stated",
+    "quote": ""
+   },
+   "customer_data": {
+    "value": "yes",
+    "quote": "Such data includes borrower information such as customer names, date of birth, addresses and Social Security numbers."
+   },
+   "ransomware": {
+    "value": "yes",
+    "quote": "The incident involved a ransomware attack affecting certain of the Firm\u2019s information systems."
+   },
+   "operations_disrupted": {
+    "value": "no",
+    "quote": "The Company has not identified any evidence of unauthorized access to its own systems and has not experienced any disruption to its operations or customer services as a result of the incident."
+   },
+   "law_enforcement": {
+    "value": "yes",
+    "quote": "Law enforcement has also been notified."
+   }
+  },
+  "days_to_file": 24,
+  "business_days_to_file": 18,
+  "delay_from": "discovered"
+ },
+ {
+  "company": "AdaptHealth Corp.  (AHCO)",
+  "cik": "0001725255",
+  "filed": "2026-07-02",
+  "accession": "0001104659-26-080297",
+  "items": [
+   "1.05 Material Cybersecurity Incidents"
+  ],
+  "url": "https://www.sec.gov/Archives/edgar/data/1725255/000110465926080297/ahco-20260627x8k.htm",
+  "facts": {
+   "incident_date": {
+    "value": "not stated",
+    "quote": ""
+   },
+   "discovered_date": {
+    "value": "June 15, 2026",
+    "quote": "On June 15, 2026, the Company received a communication from a threat actor claiming to have obtained certain data from the Company\u2019s systems."
+   },
+   "what_happened": {
+    "value": "A threat actor gained unauthorized access to the company's systems and exfiltrated data, including passwords and patient information.",
+    "quote": "A threat actor gained unauthorized access to Company systems and exfiltrated certain data therefrom."
+   },
+   "data_taken": {
+    "value": "not stated",
+    "quote": ""
+   },
+   "customer_data": {
+    "value": "yes",
+    "quote": "The data affected includes passwords associated with insurance billing and certain personally identifiable information and protected health information of patients."
+   },
+   "ransomware": {
+    "value": "not stated",
+    "quote": ""
+   },
+   "operations_disrupted": {
+    "value": "no",
+    "quote": "As of the date of this Report, the incident has not had a material impact on the Company\u2019s operations and has not affected the Company\u2019s ability to service its patients."
+   },
+   "law_enforcement": {
+    "value": "not stated",
+    "quote": ""
+   }
+  },
+  "days_to_file": 17,
+  "business_days_to_file": 13,
+  "delay_from": "discovered"
+ },
+ {
+  "company": "River Financial Corp  (RVRF)",
+  "cik": "0001641601",
+  "filed": "2026-06-25",
+  "accession": "0001193125-26-282946",
+  "items": [
+   "1.05 Material Cybersecurity Incidents",
+   "9.01 Financial Statements and Exhibits"
+  ],
+  "url": "https://www.sec.gov/Archives/edgar/data/1641601/000119312526282946/ck0001641601-20260619.htm",
+  "facts": {
+   "incident_date": {
+    "value": "June 16, 2026",
+    "quote": "On or about June 16, 2026, an unauthorized threat actor gained access to the network environment of River Financial Corporation"
+   },
+   "discovered_date": {
+    "value": "June 19, 2026",
+    "quote": "River identified the activity on or about June 19, 2026"
+   },
+   "what_happened": {
+    "value": "A threat actor gained unauthorized access to the network and deployed ransomware across portions of the server environment",
+    "quote": "On or about June 16, 2026, an unauthorized threat actor gained access to the network environment of River Financial Corporation, including River Bank & Trust (together, \u201cRiver\u201d). River identified the activity on or about June 19, 2026, and determined that ransomware had been deployed across portions of its server environment."
+   },
+   "data_taken": {
+    "value": "not stated",
+    "quote": ""
+   },
+   "customer_data": {
+    "value": "not stated",
+    "quote": ""
+   },
+   "ransomware": {
+    "value": "yes",
+    "quote": "River identified the activity on or about June 19, 2026, and determined that ransomware had been deployed across portions of its server environment."
+   },
+   "operations_disrupted": {
+    "value": "yes",
+    "quote": "Certain operations have been impacted, but River is working with external cybersecurity professionals to fully restore these operations."
+   },
+   "law_enforcement": {
+    "value": "not stated",
+    "quote": ""
+   }
+  },
+  "days_to_file": 6,
+  "business_days_to_file": 4,
+  "delay_from": "discovered"
+ },
+ {
+  "company": "8X8 INC /DE/  (EGHT)",
+  "cik": "0001023731",
+  "filed": "2026-06-23",
+  "accession": "0001023731-26-000084",
+  "items": [
+   "1.05 Material Cybersecurity Incidents"
+  ],
+  "url": "https://www.sec.gov/Archives/edgar/data/1023731/000102373126000084/eght-20260617.htm",
+  "facts": {
+   "incident_date": {
+    "value": "June 11 and 12, 2026",
+    "quote": "This unauthorized access occurred between June 11 and 12, 2026."
+   },
+   "discovered_date": {
+    "value": "not stated",
+    "quote": ""
+   },
+   "what_happened": {
+    "value": "not stated",
+    "quote": ""
+   },
+   "data_taken": {
+    "value": "not stated",
+    "quote": ""
+   },
+   "customer_data": {
+    "value": "not stated",
+    "quote": ""
+   },
+   "ransomware": {
+    "value": "not stated",
+    "quote": ""
+   },
+   "operations_disrupted": {
+    "value": "no",
+    "quote": "As of the date of this report, other than the Company\u2019s response and remediation activities, the incident has not had an impact on the Company\u2019s business or operations."
+   },
+   "law_enforcement": {
+    "value": "not stated",
+    "quote": ""
+   }
+  },
+  "days_to_file": 12,
+  "business_days_to_file": 8,
+  "delay_from": "incident"
+ },
+ {
+  "company": "iRhythm Holdings, Inc.  (IRTC)",
+  "cik": "0001388658",
+  "filed": "2026-06-15",
+  "accession": "0001388658-26-000055",
+  "items": [
+   "1.05 Material Cybersecurity Incidents"
+  ],
+  "url": "https://www.sec.gov/Archives/edgar/data/1388658/000138865826000055/irtc-20260610.htm",
+  "facts": {
+   "incident_date": {
+    "value": "June 8, 2026",
+    "quote": "On June 8, 2026, iRhythm Holdings, Inc. (the \u201cCompany\u201d) identified unauthorized activity involving data maintained on certain third-party-hosted business applications."
+   },
+   "discovered_date": {
+    "value": "June 8, 2026",
+    "quote": "On June 8, 2026, iRhythm Holdings, Inc. (the \u201cCompany\u201d) identified unauthorized activity involving data maintained on certain third-party-hosted business applications."
+   },
+   "what_happened": {
+    "value": "The threat actor claimed to have obtained sensitive information, including proprietary data, patient protected health information, and other personal information, and demanded payment to prevent its public disclosure.",
+    "quote": "On June 9, 2026, the Company received communications from a threat actor claiming to have obtained sensitive information, including proprietary data, patient protected health information and other personal information. The communications from the threat actor demanded payment in exchange for not publicly disclosing this information."
+   },
+   "data_taken": {
+    "value": "yes",
+    "quote": "Since receipt of the communications, the Company has confirmed that certain data was exfiltrated from those applications."
+   },
+   "customer_data": {
+    "value": "yes",
+    "quote": "the affected data was obtained through social engineering and is from certain third-party-hosted business applications."
+   },
+   "ransomware": {
+    "value": "not stated",
+    "quote": ""
+   },
+   "operations_disrupted": {
+    "value": "not stated",
+    "quote": ""
+   },
+   "law_enforcement": {
+    "value": "not stated",
+    "quote": ""
+   }
+  },
+  "days_to_file": 7,
+  "business_days_to_file": 5,
+  "delay_from": "discovered"
+ },
+ {
+  "company": "Oncology Institute, Inc.  (TOI, DFPH, TOIIW)",
+  "cik": "0001799191",
+  "filed": "2026-05-22",
+  "accession": "0001079973-26-000721",
+  "items": [
+   "1.05 Material Cybersecurity Incidents",
+   "9.01 Financial Statements and Exhibits"
+  ],
+  "url": "https://www.sec.gov/Archives/edgar/data/1799191/000107997326000721/toi_8k.htm",
+  "facts": {
+   "incident_date": {
+    "value": "not stated",
+    "quote": ""
+   },
+   "discovered_date": {
+    "value": "not stated",
+    "quote": ""
+   },
+   "what_happened": {
+    "value": "not stated",
+    "quote": ""
+   },
+   "data_taken": {
+    "value": "not stated",
+    "quote": ""
+   },
+   "customer_data": {
+    "value": "not stated",
+    "quote": ""
+   },
+   "ransomware": {
+    "value": "not stated",
+    "quote": ""
+   },
+   "operations_disrupted": {
+    "value": "not stated",
+    "quote": ""
+   },
+   "law_enforcement": {
+    "value": "not stated",
+    "quote": ""
+   }
+  },
+  "days_to_file": null,
+  "business_days_to_file": null,
+  "delay_from": null
+ },
+ {
+  "company": "CB Financial Services, Inc.  (CBFV)",
+  "cik": "0001605301",
+  "filed": "2026-05-11",
+  "accession": "0001605301-26-000021",
+  "items": [
+   "1.05 Material Cybersecurity Incidents"
+  ],
+  "url": "https://www.sec.gov/Archives/edgar/data/1605301/000160530126000021/cbfv-20260507.htm",
+  "facts": {
+   "incident_date": {
+    "value": "not stated",
+    "quote": ""
+   },
+   "discovered_date": {
+    "value": "not stated",
+    "quote": ""
+   },
+   "what_happened": {
+    "value": "Unauthorized use of an artificial intelligence-based software application to handle non-public customer information",
+    "quote": "the handling of certain non\u2011public customer information using an unauthorized artificial intelligence-based software application"
+   },
+   "data_taken": {
+    "value": "yes",
+    "quote": "Among the customer information the Bank has determined was disclosed are customer names, social security numbers and dates of birth"
+   },
+   "customer_data": {
+    "value": "yes",
+    "quote": "Among the customer information the Bank has determined was disclosed are customer names, social security numbers and dates of birth"
+   },
+   "ransomware": {
+    "value": "not stated",
+    "quote": ""
+   },
+   "operations_disrupted": {
+    "value": "no",
+    "quote": "The incident did not involve a disruption to the Bank's operations, customer access to accounts or services, payment systems, or core information technology infrastructure"
+   },
+   "law_enforcement": {
+    "value": "not stated",
+    "quote": ""
+   }
+  },
+  "days_to_file": null,
+  "business_days_to_file": null,
+  "delay_from": null
+ },
+ {
+  "company": "WEST PHARMACEUTICAL SERVICES INC  (WST)",
+  "cik": "0000105770",
+  "filed": "2026-05-11",
+  "accession": "0000105770-26-000068",
+  "items": [
+   "1.05 Material Cybersecurity Incidents",
+   "7.01 Regulation FD Disclosure",
+   "9.01 Financial Statements and Exhibits"
+  ],
+  "url": "https://www.sec.gov/Archives/edgar/data/105770/000010577026000068/wst-20260507.htm",
+  "facts": {
+   "incident_date": {
+    "value": "May 7, 2026",
+    "quote": "On May 7, 2026, West Pharmaceutical Services, Inc. (the \u201cCompany\u201d) determined that the Company has experienced a material cybersecurity attack"
+   },
+   "discovered_date": {
+    "value": "May 4, 2026",
+    "quote": "Upon initial detection of an intrusion on May 4, 2026, the Company promptly activated its incident response protocols"
+   },
+   "what_happened": {
+    "value": "An unauthorized party exfiltrated data and encrypted certain systems",
+    "quote": "the Company has experienced a material cybersecurity attack, in which certain data was exfiltrated by an unauthorized party and certain systems were encrypted"
+   },
+   "data_taken": {
+    "value": "yes",
+    "quote": "certain data was exfiltrated by an unauthorized party"
+   },
+   "customer_data": {
+    "value": "not stated",
+    "quote": ""
+   },
+   "ransomware": {
+    "value": "not stated",
+    "quote": ""
+   },
+   "operations_disrupted": {
+    "value": "yes",
+    "quote": "the incident and the Company\u2019s proactive response have temporarily disrupted the Company\u2019s business operations globally"
+   },
+   "law_enforcement": {
+    "value": "yes",
+    "quote": "notifying law enforcement"
+   }
+  },
+  "days_to_file": 7,
+  "business_days_to_file": 5,
+  "delay_from": "discovered"
+ },
+ {
+  "company": "Bitcoin Depot Inc.  (BTM, BTMWW)",
+  "cik": "0001901799",
+  "filed": "2026-04-08",
+  "accession": "0001193125-26-147772",
+  "items": [
+   "1.05 Material Cybersecurity Incidents",
+   "9.01 Financial Statements and Exhibits"
+  ],
+  "url": "https://www.sec.gov/Archives/edgar/data/1901799/000119312526147772/btm-20260406.htm",
+  "facts": {
+   "incident_date": {
+    "value": "not stated",
+    "quote": ""
+   },
+   "discovered_date": {
+    "value": "March 23, 2026",
+    "quote": "On March 23, 2026, Bitcoin Depot Inc. (the \u201cCompany\u201d) discovered that an unauthorized party gained access to certain of its information technology systems."
+   },
+   "what_happened": {
+    "value": "An unauthorized party gained access to the company's information technology systems and transferred Bitcoin from company-controlled wallets.",
+    "quote": "Upon detection, the Company promptly activated its incident response protocols, engaged external cybersecurity experts, and notified law enforcement. Based on the Company\u2019s investigation to date, the unauthorized actor gained access to certain systems and obtained control of credentials associated with the Company\u2019s digital asset settlement accounts. As a result, the unauthorized actor transferred approximately 50.903 Bitcoin from Company-controlled wallets, valued at approximately $3.665 million as of the date of this report, without authorization."
+   },
+   "data_taken": {
+    "value": "yes",
+    "quote": "the unauthorized actor gained access to certain systems and obtained control of credentials associated with the Company\u2019s digital asset settlement accounts."
+   },
+   "customer_data": {
+    "value": "no",
+    "quote": "The Company further believes that the incident was contained to the Company\u2019s corporate environment and did not affect the Company\u2019s customer platforms, divisions, systems, data or environments."
+   },
+   "ransomware": {
+    "value": "not stated",
+    "quote": ""
+   },
+   "operations_disrupted": {
+    "value": "no",
+    "quote": "As of the date of this Current Report on Form 8-K, the incident has not had a material impact on the Company\u2019s operations."
+   },
+   "law_enforcement": {
+    "value": "yes",
+    "quote": "Upon detection, the Company promptly activated its incident response protocols, engaged external cybersecurity experts, and notified law enforcement."
+   }
+  },
+  "days_to_file": 16,
+  "business_days_to_file": 12,
+  "delay_from": "discovered"
+ },
+ {
+  "company": "CareCloud, Inc.  (CCLD, CCLDO)",
+  "cik": "0001582982",
+  "filed": "2026-03-27",
+  "accession": "0001493152-26-013239",
+  "items": [
+   "1.05 Material Cybersecurity Incidents",
+   "9.01 Financial Statements and Exhibits"
+  ],
+  "url": "https://www.sec.gov/Archives/edgar/data/1582982/000149315226013239/form8-k.htm",
+  "facts": {
+   "incident_date": {
+    "value": "March 16, 2026",
+    "quote": "On March 16, 2026, CareCloud, Inc. (the \u201cCompany\u201d) experienced a temporary network disruption in its CareCloud Health division"
+   },
+   "discovered_date": {
+    "value": "not stated",
+    "quote": ""
+   },
+   "what_happened": {
+    "value": "An unauthorized third party temporarily accessed the system, causing a temporary network disruption and partial data access issues in one of the electronic health record environments.",
+    "quote": "The Company further believes that the incident was caused by an unauthorized third party who temporarily had access to the system."
+   },
+   "data_taken": {
+    "value": "not stated",
+    "quote": ""
+   },
+   "customer_data": {
+    "value": "not stated",
+    "quote": ""
+   },
+   "ransomware": {
+    "value": "not stated",
+    "quote": ""
+   },
+   "operations_disrupted": {
+    "value": "not stated",
+    "quote": ""
+   },
+   "law_enforcement": {
+    "value": "yes",
+    "quote": "The Company has reported the matter to the appropriate law enforcement authorities."
+   }
+  },
+  "days_to_file": 11,
+  "business_days_to_file": 9,
+  "delay_from": "incident"
+ },
+ {
+  "company": "TRIO-TECH INTERNATIONAL  (TRT)",
+  "cik": "0000732026",
+  "filed": "2026-03-20",
+  "accession": "0001437749-26-009193",
+  "items": [
+   "1.05 Material Cybersecurity Incidents"
+  ],
+  "url": "https://www.sec.gov/Archives/edgar/data/732026/000143774926009193/trt20260320_8k.htm",
+  "facts": {
+   "incident_date": {
+    "value": "March 11, 2026",
+    "quote": "On March 11, 2026, Trio-Tech International (\u201cCompany\u201d) identified and responded to a cybersecurity incident in one of its subsidiaries (\u201csubsidiary\u201d) in Singapore."
+   },
+   "discovered_date": {
+    "value": "March 11, 2026",
+    "quote": "On March 11, 2026, Trio-Tech International (\u201cCompany\u201d) identified and responded to a cybersecurity incident in one of its subsidiaries (\u201csubsidiary\u201d) in Singapore."
+   },
+   "what_happened": {
+    "value": "not stated",
+    "quote": ""
+   },
+   "data_taken": {
+    "value": "yes",
+    "quote": "the unauthorized disclosure of certain Company data."
+   },
+   "customer_data": {
+    "value": "not stated",
+    "quote": ""
+   },
+   "ransomware": {
+    "value": "yes",
+    "quote": "The subsidiary experienced a ransomware incident that resulted in encryption of certain files within the Company\u2019s network."
+   },
+   "operations_disrupted": {
+    "value": "not stated",
+    "quote": ""
+   },
+   "law_enforcement": {
+    "value": "yes",
+    "quote": "notifying law enforcement in Singapore."
+   }
+  },
+  "days_to_file": 9,
+  "business_days_to_file": 7,
+  "delay_from": "discovered"
+ },
+ {
+  "company": "UFP TECHNOLOGIES INC  (UFPT)",
+  "cik": "0000914156",
+  "filed": "2026-02-24",
+  "accession": "0001628280-26-011152",
+  "items": [
+   "1.05 Material Cybersecurity Incidents"
+  ],
+  "url": "https://www.sec.gov/Archives/edgar/data/914156/000162828026011152/ufpt-20260219.htm",
+  "facts": {
+   "incident_date": {
+    "value": "not stated",
+    "quote": ""
+   },
+   "discovered_date": {
+    "value": "February 14, 2026",
+    "quote": "On or about February 14, 2026, UFP Technologies, Inc. (the \u201cCompany\u201d) detected suspicious activity involving its information technology (\u201cIT\u201d) systems."
+   },
+   "what_happened": {
+    "value": "Unauthorized access to IT systems occurred, leading to the exfiltration of certain data and disruption of functions such as billing and label making.",
+    "quote": "The incident appears to have impacted many but not all of the Company\u2019s IT systems and affected functions such as billing and label making for customer deliveries. Certain Company or Company-related data appear to have been stolen or destroyed."
+   },
+   "data_taken": {
+    "value": "yes",
+    "quote": "Certain Company or Company-related data appear to have been stolen or destroyed."
+   },
+   "customer_data": {
+    "value": "not stated",
+    "quote": ""
+   },
+   "ransomware": {
+    "value": "not stated",
+    "quote": ""
+   },
+   "operations_disrupted": {
+    "value": "yes",
+    "quote": "The incident appears to have impacted many but not all of the Company\u2019s IT systems and affected functions such as billing and label making for customer deliveries."
+   },
+   "law_enforcement": {
+    "value": "not stated",
+    "quote": ""
+   }
+  },
+  "days_to_file": 10,
+  "business_days_to_file": 7,
+  "delay_from": "discovered"
+ },
+ {
+  "company": "Coupang, Inc.  (CPNG)",
+  "cik": "0001834584",
+  "filed": "2025-12-16",
+  "accession": "0001834584-25-000196",
+  "items": [
+   "1.05 Material Cybersecurity Incidents"
+  ],
+  "url": "https://www.sec.gov/Archives/edgar/data/1834584/000183458425000196/cpng-20251215.htm",
+  "facts": {
+   "incident_date": {
+    "value": "not stated",
+    "quote": ""
+   },
+   "discovered_date": {
+    "value": "not stated",
+    "quote": ""
+   },
+   "what_happened": {
+    "value": "not stated",
+    "quote": ""
+   },
+   "data_taken": {
+    "value": "not stated",
+    "quote": ""
+   },
+   "customer_data": {
+    "value": "not stated",
+    "quote": ""
+   },
+   "ransomware": {
+    "value": "not stated",
+    "quote": ""
+   },
+   "operations_disrupted": {
+    "value": "no",
+    "quote": "Coupang\u2019s operations have not been materially disrupted."
+   },
+   "law_enforcement": {
+    "value": "yes",
+    "quote": "reported the Incident to the relevant Korean regulatory and law enforcement authorities"
+   }
+  },
+  "days_to_file": null,
+  "business_days_to_file": null,
+  "delay_from": null
+ },
+ {
+  "company": "BayFirst Financial Corp.  (BAFN)",
+  "cik": "0001649739",
+  "filed": "2025-10-30",
+  "accession": "0001649739-25-000246",
+  "items": [
+   "1.05 Material Cybersecurity Incidents",
+   "2.02 Results of Operations and Financial Condition",
+   "7.01 Regulation FD Disclosure",
+   "9.01 Financial Statements and Exhibits"
+  ],
+  "url": "https://www.sec.gov/Archives/edgar/data/1649739/000164973925000246/bafn-20251028.htm",
+  "facts": {
+   "incident_date": {
+    "value": "August 14, 2025",
+    "quote": "Item 1.05. Cybersecurity Incidents On August 14, 2025, BayFirst National Bank (\u201cBayFirst\u201d) was notified of a cybersecurity incident experienced by a third-party provider of marketing services."
+   },
+   "discovered_date": {
+    "value": "August 14, 2025",
+    "quote": "Cybersecurity Incidents On August 14, 2025, BayFirst National Bank (\u201cBayFirst\u201d) was notified of a cybersecurity incident experienced by a third-party provider of marketing services."
+   },
+   "what_happened": {
+    "value": "A third-party provider's environment was compromised, leading to unauthorized access of customer information.",
+    "quote": "Based on the information available to date, personal information, including name, date of birth, and social security/tax identification numbers of some BayFirst customers were accessed without authorization."
+   },
+   "data_taken": {
+    "value": "yes",
+    "quote": "Based on the information available to date, personal information, including name, date of birth, and social security/tax identification numbers of some BayFirst customers were accessed without authorization."
+   },
+   "customer_data": {
+    "value": "yes",
+    "quote": "Based on the information available to date, personal information, including name, date of birth, and social security/tax identification numbers of some BayFirst customers were accessed without authorization."
+   },
+   "ransomware": {
+    "value": "not stated",
+    "quote": ""
+   },
+   "operations_disrupted": {
+    "value": "not stated",
+    "quote": ""
+   },
+   "law_enforcement": {
+    "value": "yes",
+    "quote": "The third-party provider also promptly notified law enforcement."
+   }
+  },
+  "days_to_file": 77,
+  "business_days_to_file": 55,
+  "delay_from": "discovered"
+ },
+ {
+  "company": "JEWETT CAMERON TRADING CO LTD  (JCTC)",
+  "cik": "0000885307",
+  "filed": "2025-10-21",
+  "accession": "0001079973-25-001631",
+  "items": [
+   "1.05 Material Cybersecurity Incidents",
+   "9.01 Financial Statements and Exhibits"
+  ],
+  "url": "https://www.sec.gov/Archives/edgar/data/885307/000107997325001631/jctc_8k.htm",
+  "facts": {
+   "incident_date": {
+    "value": "October 15, 2025",
+    "quote": "On October 15, 2025, Jewett-Cameron Trading Co. Ltd. (the \u201cCompany\u201d) learned that a threat actor had gained unauthorized access to portions of the Company\u2019s information technology (\u201cIT\u201d) environment"
+   },
+   "discovered_date": {
+    "value": "October 15, 2025",
+    "quote": "On October 15, 2025, Jewett-Cameron Trading Co. Ltd. (the \u201cCompany\u201d) learned that a threat actor had gained unauthorized access to portions of the Company\u2019s information technology (\u201cIT\u201d) environment"
+   },
+   "what_happened": {
+    "value": "A third party gained unauthorized access to the company's IT systems and deployed encryption and monitoring software, leading to data exfiltration and potential public release of information.",
+    "quote": "Based on its investigation to date, the Company believes that the cybersecurity incident consisted of unauthorized access and deployment of encryption and monitoring software by a third party to a portion of the Company\u2019s internal corporate IT systems."
+   },
+   "data_taken": {
+    "value": "yes",
+    "quote": "Although the Company ascertained that certain information was exfiltrated, it is still investigating the extent of compromise of any sensitive information contained within the accessed IT systems."
+   },
+   "customer_data": {
+    "value": "not stated",
+    "quote": "We have no current evidence that any personally identifiable information of any employees, customers, suppliers or vendors has been compromised"
+   },
+   "ransomware": {
+    "value": "not stated",
+    "quote": ""
+   },
+   "operations_disrupted": {
+    "value": "yes",
+    "quote": "The incident caused disruptions and limitation of access to portions of the Company\u2019s business applications supporting aspects of the Company\u2019s operations and corporate functions"
+   },
+   "law_enforcement": {
+    "value": "yes",
+    "quote": "The Company also immediately notified law enforcement"
+   }
+  },
+  "days_to_file": 6,
+  "business_days_to_file": 4,
+  "delay_from": "discovered"
+ },
+ {
+  "company": "F5, INC.  (FFIV)",
+  "cik": "0001048695",
+  "filed": "2025-10-15",
+  "accession": "0001048695-25-000149",
+  "items": [
+   "1.05 Material Cybersecurity Incidents",
+   "5.02 Departure or Appointment of Directors or Officers",
+   "7.01 Regulation FD Disclosure"
+  ],
+  "url": "https://www.sec.gov/Archives/edgar/data/1048695/000104869525000149/ffiv-20251015.htm",
+  "facts": {
+   "incident_date": {
+    "value": "not stated",
+    "quote": ""
+   },
+   "discovered_date": {
+    "value": "August 9, 2025",
+    "quote": "Item 1.05 Material Cybersecurity Incidents On August 9, 2025, F5, Inc. (the \u201cCompany\u201d, \u201cF5\u201d, \u201cwe\u201d, or \u201cour\u201d) learned that a highly sophisticated nation-state threat actor had gained unauthorized access to certain Company systems."
+   },
+   "what_happened": {
+    "value": "not stated",
+    "quote": ""
+   },
+   "data_taken": {
+    "value": "yes",
+    "quote": "During the course of its investigation, the Company determined that the threat actor maintained long-term, persistent access to certain F5 systems, including the BIG-IP product development environment and engineering knowledge management platform. Through this access, certain files were exfiltrated, some of which contained certain portions of the Company\u2019s BIG-IP source code and information about undisclosed vulnerabilities that it was working on in BIG-IP."
+   },
+   "customer_data": {
+    "value": "yes",
+    "quote": "However, some of the exfiltrated files from our knowledge management platform contained configuration or implementation information for a small percentage of customers."
+   },
+   "ransomware": {
+    "value": "not stated",
+    "quote": ""
+   },
+   "operations_disrupted": {
+    "value": "not stated",
+    "quote": ""
+   },
+   "law_enforcement": {
+    "value": "yes",
+    "quote": "The Company is actively engaged with federal law enforcement and government partners in connection with this incident."
+   }
+  },
+  "days_to_file": 67,
+  "business_days_to_file": 48,
+  "delay_from": "discovered"
+ },
+ {
+  "company": "DATA I/O CORP  (DAIO)",
+  "cik": "0000351998",
+  "filed": "2025-09-10",
+  "accession": "0001654954-25-010613",
+  "items": [
+   "1.05 Material Cybersecurity Incidents",
+   "7.01 Regulation FD Disclosure",
+   "9.01 Financial Statements and Exhibits"
+  ],
+  "url": "https://www.sec.gov/Archives/edgar/data/351998/000165495425010613/daio_8k.htm",
+  "facts": {
+   "incident_date": {
+    "value": "not stated",
+    "quote": ""
+   },
+   "discovered_date": {
+    "value": "not stated",
+    "quote": ""
+   },
+   "what_happened": {
+    "value": "not stated",
+    "quote": ""
+   },
+   "data_taken": {
+    "value": "not stated",
+    "quote": ""
+   },
+   "customer_data": {
+    "value": "not stated",
+    "quote": ""
+   },
+   "ransomware": {
+    "value": "not stated",
+    "quote": ""
+   },
+   "operations_disrupted": {
+    "value": "not stated",
+    "quote": ""
+   },
+   "law_enforcement": {
+    "value": "not stated",
+    "quote": ""
+   }
+  },
+  "days_to_file": null,
+  "business_days_to_file": null,
+  "delay_from": null
+ },
+ {
+  "company": "WYTEC INTERNATIONAL INC  (WYTC)",
+  "cik": "0001560143",
+  "filed": "2025-08-29",
+  "accession": "0001683168-25-006583",
+  "items": [
+   "1.05 Material Cybersecurity Incidents"
+  ],
+  "url": "https://www.sec.gov/Archives/edgar/data/1560143/000168316825006583/wytec_8k.htm",
+  "facts": {
+   "incident_date": {
+    "value": "not stated",
+    "quote": ""
+   },
+   "discovered_date": {
+    "value": "August 25, 2025",
+    "quote": "On August 25, 2025 , Wytec International, Inc. (the \u201cCompany\u201d) became aware of a cybersecurity incident"
+   },
+   "what_happened": {
+    "value": "A bad actor defaced the company's website multiple times, leading to website inoperability and cancellation of a seminar.",
+    "quote": "a bad actor published a defaced website at the Company\u2019s web address, wytecintl.com. After the Company restored the website from back-ups, the bad actor was able to deface the website again."
+   },
+   "data_taken": {
+    "value": "not stated",
+    "quote": ""
+   },
+   "customer_data": {
+    "value": "not stated",
+    "quote": ""
+   },
+   "ransomware": {
+    "value": "not stated",
+    "quote": ""
+   },
+   "operations_disrupted": {
+    "value": "yes",
+    "quote": "the Company was forced to cancel a seminar scheduled for September 2, 2025."
+   },
+   "law_enforcement": {
+    "value": "not stated",
+    "quote": ""
+   }
+  },
+  "days_to_file": 4,
+  "business_days_to_file": 4,
+  "delay_from": "discovered"
+ },
+ {
+  "company": "DATA I/O CORP  (DAIO)",
+  "cik": "0000351998",
+  "filed": "2025-08-21",
+  "accession": "0001654954-25-009925",
+  "items": [
+   "1.05 Material Cybersecurity Incidents"
+  ],
+  "url": "https://www.sec.gov/Archives/edgar/data/351998/000165495425009925/daio_8k.htm",
+  "facts": {
+   "incident_date": {
+    "value": "not stated",
+    "quote": ""
+   },
+   "discovered_date": {
+    "value": "not stated",
+    "quote": ""
+   },
+   "what_happened": {
+    "value": "not stated",
+    "quote": ""
+   },
+   "data_taken": {
+    "value": "not stated",
+    "quote": ""
+   },
+   "customer_data": {
+    "value": "not stated",
+    "quote": ""
+   },
+   "ransomware": {
+    "value": "not stated",
+    "quote": ""
+   },
+   "operations_disrupted": {
+    "value": "not stated",
+    "quote": ""
+   },
+   "law_enforcement": {
+    "value": "not stated",
+    "quote": ""
+   }
+  },
+  "days_to_file": null,
+  "business_days_to_file": null,
+  "delay_from": null
+ },
+ {
+  "company": "UNITED NATURAL FOODS INC  (UNFI)",
+  "cik": "0001020859",
+  "filed": "2025-06-26",
+  "accession": "0001020859-25-000036",
+  "items": [
+   "1.05 Material Cybersecurity Incidents",
+   "7.01 Regulation FD Disclosure"
+  ],
+  "url": "https://www.sec.gov/Archives/edgar/data/1020859/000102085925000036/unfi-20250621.htm",
+  "facts": {
+   "incident_date": {
+    "value": "June 5, 2025",
+    "quote": "on June 5, 2025 , United Natural Foods, Inc. (the \"Company\") became aware of unauthorized activity on certain information technology (IT) systems."
+   },
+   "discovered_date": {
+    "value": "June 5, 2025",
+    "quote": "on June 5, 2025 , United Natural Foods, Inc. (the \"Company\") became aware of unauthorized activity on certain information technology (IT) systems."
+   },
+   "what_happened": {
+    "value": "not stated",
+    "quote": ""
+   },
+   "data_taken": {
+    "value": "not stated",
+    "quote": ""
+   },
+   "customer_data": {
+    "value": "no",
+    "quote": "the Company does not anticipate sending any notifications to individual consumers as a result of this incident because it did not involve a breach of security of personal information or protected health information"
+   },
+   "ransomware": {
+    "value": "not stated",
+    "quote": ""
+   },
+   "operations_disrupted": {
+    "value": "yes",
+    "quote": "which temporarily impacted the Company\u2019s ability to fulfill and distribute customer orders."
+   },
+   "law_enforcement": {
+    "value": "not stated",
+    "quote": ""
+   }
+  },
+  "days_to_file": null,
+  "business_days_to_file": null,
+  "delay_from": "follow-up"
+ },
+ {
+  "company": "Zoomcar Holdings, Inc.  (ZCAR, ZCARW)",
+  "cik": "0001854275",
+  "filed": "2025-06-13",
+  "accession": "0001213900-25-054319",
+  "items": [
+   "1.05 Material Cybersecurity Incidents"
+  ],
+  "url": "https://www.sec.gov/Archives/edgar/data/1854275/000121390025054319/ea0245724-8k_zoomcar.htm",
+  "facts": {
+   "incident_date": {
+    "value": "not stated",
+    "quote": ""
+   },
+   "discovered_date": {
+    "value": "June 9, 2025",
+    "quote": "On June 9, 2025, Zoomcar Holdings, Inc. (the \u201cCompany\u201d) identified a cybersecurity incident involving unauthorized access to its information systems."
+   },
+   "what_happened": {
+    "value": "An unauthorized third party accessed a limited dataset containing certain personal information of a subset of approximately 8.4 million users.",
+    "quote": "Based on preliminary findings, the Company determined that an unauthorized third party accessed a limited dataset containing certain personal information of a subset of approximately 8.4 million users, including names, phone numbers, car registration numbers, personal addresses and email addresses associated with such users."
+   },
+   "data_taken": {
+    "value": "not stated",
+    "quote": ""
+   },
+   "customer_data": {
+    "value": "not stated",
+    "quote": ""
+   },
+   "ransomware": {
+    "value": "not stated",
+    "quote": ""
+   },
+   "operations_disrupted": {
+    "value": "no",
+    "quote": "To date, the incident has not resulted in any material disruption to the Company\u2019s operations."
+   },
+   "law_enforcement": {
+    "value": "yes",
+    "quote": "The Company has also notified the appropriate regulatory and law enforcement authorities and is cooperating fully with their inquiries."
+   }
+  },
+  "days_to_file": 4,
+  "business_days_to_file": 4,
+  "delay_from": "discovered"
+ },
+ {
+  "company": "Coinbase Global, Inc.  (COIN)",
+  "cik": "0001679788",
+  "filed": "2025-05-15",
+  "accession": "0001679788-25-000094",
+  "items": [
+   "1.05 Material Cybersecurity Incidents",
+   "9.01 Financial Statements and Exhibits"
+  ],
+  "url": "https://www.sec.gov/Archives/edgar/data/1679788/000167978825000094/coin-20250514.htm",
+  "facts": {
+   "incident_date": {
+    "value": "not stated",
+    "quote": ""
+   },
+   "discovered_date": {
+    "value": "not stated",
+    "quote": ""
+   },
+   "what_happened": {
+    "value": "An unknown threat actor claimed to have obtained information about Coinbase customer accounts and internal documentation by paying contractors or employees to collect data from internal systems.",
+    "quote": "The communication demanded money in exchange for not publicly disclosing the information. The threat actor appears to have obtained this information by paying multiple contractors or employees working in support roles outside the United States to collect information from internal Coinbase systems to which they had access in order to perform their job responsibilities."
+   },
+   "data_taken": {
+    "value": "not stated",
+    "quote": ""
+   },
+   "customer_data": {
+    "value": "not stated",
+    "quote": ""
+   },
+   "ransomware": {
+    "value": "not stated",
+    "quote": ""
+   },
+   "operations_disrupted": {
+    "value": "not stated",
+    "quote": ""
+   },
+   "law_enforcement": {
+    "value": "not stated",
+    "quote": ""
+   }
+  },
+  "days_to_file": null,
+  "business_days_to_file": null,
+  "delay_from": null
+ },
+ {
+  "company": "NUCOR CORP  (NUE)",
+  "cik": "0000073309",
+  "filed": "2025-05-14",
+  "accession": "0001193125-25-119311",
+  "items": [
+   "1.05 Material Cybersecurity Incidents"
+  ],
+  "url": "https://www.sec.gov/Archives/edgar/data/73309/000119312525119311/d795264d8k.htm",
+  "facts": {
+   "incident_date": {
+    "value": "not stated",
+    "quote": ""
+   },
+   "discovered_date": {
+    "value": "not stated",
+    "quote": ""
+   },
+   "what_happened": {
+    "value": "Unauthorized third party access to certain information technology systems",
+    "quote": "unauthorized third party access to certain information technology systems"
+   },
+   "data_taken": {
+    "value": "not stated",
+    "quote": ""
+   },
+   "customer_data": {
+    "value": "not stated",
+    "quote": ""
+   },
+   "ransomware": {
+    "value": "not stated",
+    "quote": ""
+   },
+   "operations_disrupted": {
+    "value": "yes",
+    "quote": "the Company temporarily and proactively halted certain production operations at various locations"
+   },
+   "law_enforcement": {
+    "value": "yes",
+    "quote": "has notified federal law enforcement authorities"
+   }
+  },
+  "days_to_file": null,
+  "business_days_to_file": null,
+  "delay_from": null
+ },
+ {
+  "company": "CONDUENT Inc  (CNDT)",
+  "cik": "0001677703",
+  "filed": "2025-04-14",
+  "accession": "0001677703-25-000067",
+  "items": [
+   "1.05 Material Cybersecurity Incidents"
+  ],
+  "url": "https://www.sec.gov/Archives/edgar/data/1677703/000167770325000067/cndt-20250409.htm",
+  "facts": {
+   "incident_date": {
+    "value": "not stated",
+    "quote": ""
+   },
+   "discovered_date": {
+    "value": "January 13, 2025",
+    "quote": "Material Cybersecurity Incidents On January 13, 2025, Conduent Incorporated (the \"Company\") experienced an operational disruption and learned that a \u2018threat actor\u2019 gained unauthorized access to a limited portion of the Company\u2019s environment."
+   },
+   "what_happened": {
+    "value": "not stated",
+    "quote": ""
+   },
+   "data_taken": {
+    "value": "yes",
+    "quote": "the threat actor exfiltrated a set of files associated with a limited number of the Company\u2019s clients."
+   },
+   "customer_data": {
+    "value": "yes",
+    "quote": "the data sets contained a significant number of individuals\u2019 personal information associated with our clients' end-users."
+   },
+   "ransomware": {
+    "value": "not stated",
+    "quote": ""
+   },
+   "operations_disrupted": {
+    "value": "not stated",
+    "quote": ""
+   },
+   "law_enforcement": {
+    "value": "not stated",
+    "quote": ""
+   }
+  },
+  "days_to_file": 91,
+  "business_days_to_file": 65,
+  "delay_from": "discovered"
+ },
+ {
+  "company": "Sensata Technologies Holding plc  (ST)",
+  "cik": "0001477294",
+  "filed": "2025-04-09",
+  "accession": "0001477294-25-000047",
+  "items": [
+   "1.05 Material Cybersecurity Incidents"
+  ],
+  "url": "https://www.sec.gov/Archives/edgar/data/1477294/000147729425000047/st-20250406.htm",
+  "facts": {
+   "incident_date": {
+    "value": "April 6, 2025",
+    "quote": "On April 6, 2025, Sensata Technologies Holding plc (the \u201cCompany\u201d) experienced a ransomware incident"
+   },
+   "discovered_date": {
+    "value": "not stated",
+    "quote": ""
+   },
+   "what_happened": {
+    "value": "A ransomware attack encrypted certain devices in the company's network",
+    "quote": "Sensata Technologies Holding plc (the \u201cCompany\u201d) experienced a ransomware incident that has encrypted certain devices in the Company\u2019s network"
+   },
+   "data_taken": {
+    "value": "yes",
+    "quote": "The preliminary investigation has identified evidence that files were taken from the Company\u2019s environment"
+   },
+   "customer_data": {
+    "value": "not stated",
+    "quote": ""
+   },
+   "ransomware": {
+    "value": "yes",
+    "quote": "Sensata Technologies Holding plc (the \u201cCompany\u201d) experienced a ransomware incident"
+   },
+   "operations_disrupted": {
+    "value": "yes",
+    "quote": "The incident has temporarily impacted Sensata\u2019s operations, including shipping, receiving, manufacturing production, and various other support functions"
+   },
+   "law_enforcement": {
+    "value": "yes",
+    "quote": "In coordination with legal counsel, the Company has notified law enforcement about the matter"
+   }
+  },
+  "days_to_file": 3,
+  "business_days_to_file": 3,
+  "delay_from": "incident"
+ },
+ {
+  "company": "NATIONAL PRESTO INDUSTRIES INC  (NPK)",
+  "cik": "0000080172",
+  "filed": "2025-03-06",
+  "accession": "0001437749-25-006475",
+  "items": [
+   "1.05 Material Cybersecurity Incidents",
+   "9.01 Financial Statements and Exhibits"
+  ],
+  "url": "https://www.sec.gov/Archives/edgar/data/80172/000143774925006475/npk20250306_8k.htm",
+  "facts": {
+   "incident_date": {
+    "value": "March 1, 2025",
+    "quote": "On March 1, 2025, the Registrant experienced a system outage caused by a cybersecurity incident."
+   },
+   "discovered_date": {
+    "value": "not stated",
+    "quote": ""
+   },
+   "what_happened": {
+    "value": "A cybersecurity incident caused a system outage, which temporarily impacted operations.",
+    "quote": "On March 1, 2025, the Registrant experienced a system outage caused by a cybersecurity incident."
+   },
+   "data_taken": {
+    "value": "not stated",
+    "quote": ""
+   },
+   "customer_data": {
+    "value": "not stated",
+    "quote": ""
+   },
+   "ransomware": {
+    "value": "not stated",
+    "quote": ""
+   },
+   "operations_disrupted": {
+    "value": "not stated",
+    "quote": ""
+   },
+   "law_enforcement": {
+    "value": "not stated",
+    "quote": ""
+   }
+  },
+  "days_to_file": 5,
+  "business_days_to_file": 4,
+  "delay_from": "incident"
+ },
+ {
+  "company": "LEE ENTERPRISES, Inc  (LEE)",
+  "cik": "0000058361",
+  "filed": "2025-02-18",
+  "accession": "0001628280-25-005855",
+  "items": [
+   "1.05 Material Cybersecurity Incidents"
+  ],
+  "url": "https://www.sec.gov/Archives/edgar/data/58361/000162828025005855/lee-20250212.htm",
+  "facts": {
+   "incident_date": {
+    "value": "February 3, 2025",
+    "quote": "On February 3, 2025, Lee Enterprises, Inc. (\"Lee\" or the \"Company\") experienced a systems outage caused by a cybersecurity attack."
+   },
+   "discovered_date": {
+    "value": "not stated",
+    "quote": ""
+   },
+   "what_happened": {
+    "value": "Threat actors unlawfully accessed the company's network, encrypted critical applications, and exfiltrated certain files.",
+    "quote": "Preliminary investigations indicate that threat actors unlawfully accessed the Company\u2019s network, encrypted critical applications, and exfiltrated certain files."
+   },
+   "data_taken": {
+    "value": "yes",
+    "quote": "Preliminary investigations indicate that threat actors unlawfully accessed the Company\u2019s network, encrypted critical applications, and exfiltrated certain files."
+   },
+   "customer_data": {
+    "value": "not stated",
+    "quote": ""
+   },
+   "ransomware": {
+    "value": "yes",
+    "quote": "Preliminary investigations indicate that threat actors unlawfully accessed the Company\u2019s network, encrypted critical applications, and exfiltrated certain files."
+   },
+   "operations_disrupted": {
+    "value": "yes",
+    "quote": "The incident impacted the Company\u2019s operations, including distribution of products, billing, collections, and vendor payments."
+   },
+   "law_enforcement": {
+    "value": "not stated",
+    "quote": ""
+   }
+  },
+  "days_to_file": 15,
+  "business_days_to_file": 11,
+  "delay_from": "incident"
+ },
+ {
+  "company": "Krispy Kreme, Inc.  (DNUT)",
+  "cik": "0001857154",
+  "filed": "2024-12-11",
+  "accession": "0001857154-24-000123",
+  "items": [
+   "1.05 Material Cybersecurity Incidents"
+  ],
+  "url": "https://www.sec.gov/Archives/edgar/data/1857154/000185715424000123/dnut-20241211.htm",
+  "facts": {
+   "incident_date": {
+    "value": "not stated",
+    "quote": ""
+   },
+   "discovered_date": {
+    "value": "not stated",
+    "quote": ""
+   },
+   "what_happened": {
+    "value": "not stated",
+    "quote": ""
+   },
+   "data_taken": {
+    "value": "not stated",
+    "quote": ""
+   },
+   "customer_data": {
+    "value": "not stated",
+    "quote": ""
+   },
+   "ransomware": {
+    "value": "not stated",
+    "quote": ""
+   },
+   "operations_disrupted": {
+    "value": "yes",
+    "quote": "Krispy Kreme shops globally are open, and consumers are able to place orders in person, but the Company is experiencing certain operational disruptions, including with online ordering in parts of the United States."
+   },
+   "law_enforcement": {
+    "value": "yes",
+    "quote": "has notified federal law enforcement."
+   }
+  },
+  "days_to_file": null,
+  "business_days_to_file": null,
+  "delay_from": null
+ },
+ {
+  "company": "ENGLOBAL CORP  (ENG)",
+  "cik": "0000933738",
+  "filed": "2024-12-02",
+  "accession": "0001654954-24-015098",
+  "items": [
+   "1.05 Material Cybersecurity Incidents"
+  ],
+  "url": "https://www.sec.gov/Archives/edgar/data/933738/000165495424015098/eng_8k.htm",
+  "facts": {
+   "incident_date": {
+    "value": "November 25, 2024",
+    "quote": "On November 25, 2024, ENGlobal Corporation (the \u201cCompany\u201d) became aware of a cybersecurity incident."
+   },
+   "discovered_date": {
+    "value": "November 25, 2024",
+    "quote": "On November 25, 2024, ENGlobal Corporation (the \u201cCompany\u201d) became aware of a cybersecurity incident."
+   },
+   "what_happened": {
+    "value": "A threat actor illegally accessed the company's IT system and encrypted some of its data files.",
+    "quote": "The preliminary investigation has revealed that a threat actor illegally accessed the Company\u2019s information technology (\u201cIT\u201d) system and encrypted some of its data files."
+   },
+   "data_taken": {
+    "value": "yes",
+    "quote": "The preliminary investigation has revealed that a threat actor illegally accessed the Company\u2019s information technology (\u201cIT\u201d) system and encrypted some of its data files."
+   },
+   "customer_data": {
+    "value": "not stated",
+    "quote": ""
+   },
+   "ransomware": {
+    "value": "not stated",
+    "quote": ""
+   },
+   "operations_disrupted": {
+    "value": "yes",
+    "quote": "access to the Company\u2019s IT system is limited to essential business operations."
+   },
+   "law_enforcement": {
+    "value": "not stated",
+    "quote": ""
+   }
+  },
+  "days_to_file": 7,
+  "business_days_to_file": 5,
+  "delay_from": "discovered"
+ },
+ {
+  "company": "iLearningEngines, Inc.  (AILE, AILEW)",
+  "cik": "0001835972",
+  "filed": "2024-11-18",
+  "accession": "0001213900-24-099394",
+  "items": [
+   "1.05 Material Cybersecurity Incidents",
+   "4.02 Non-Reliance on Previously Issued Financial Statements",
+   "5.02 Departure or Appointment of Directors or Officers",
+   "8.01 Other Events"
+  ],
+  "url": "https://www.sec.gov/Archives/edgar/data/1835972/000121390024099394/ea0221424-8k_ilearning.htm",
+  "facts": {
+   "incident_date": {
+    "value": "not stated",
+    "quote": ""
+   },
+   "discovered_date": {
+    "value": "not stated",
+    "quote": ""
+   },
+   "what_happened": {
+    "value": "A threat actor illegally accessed the company's environment, certain files on its network, misdirected a $250,000 wire payment, and deleted a number of email messages",
+    "quote": "a threat actor illegally accessed the Company\u2019s environment and certain files on its network, misdirected a $250,000 wire payment, and deleted a number of email messages"
+   },
+   "data_taken": {
+    "value": "yes",
+    "quote": "a threat actor illegally accessed the Company\u2019s environment and certain files on its network"
+   },
+   "customer_data": {
+    "value": "not stated",
+    "quote": ""
+   },
+   "ransomware": {
+    "value": "not stated",
+    "quote": ""
+   },
+   "operations_disrupted": {
+    "value": "yes",
+    "quote": "the Company believes that the cybersecurity incident will have a material impact on its operations during the quarter ended December 31, 2024"
+   },
+   "law_enforcement": {
+    "value": "not stated",
+    "quote": ""
+   }
+  },
+  "days_to_file": null,
+  "business_days_to_file": null,
+  "delay_from": null
+ },
+ {
+  "company": "HALLIBURTON CO  (HAL)",
+  "cik": "0000045012",
+  "filed": "2024-09-03",
+  "accession": "0000045012-24-000052",
+  "items": [
+   "1.05 Material Cybersecurity Incidents"
+  ],
+  "url": "https://www.sec.gov/Archives/edgar/data/45012/000004501224000052/hal-20240830.htm",
+  "facts": {
+   "incident_date": {
+    "value": "August 21, 2024",
+    "quote": "As previously disclosed in a Current Report on Form 8-K, on August 21, 2024, Halliburton Company (the \u201cCompany\u201d) became aware that an unauthorized third party gained access to certain of its systems."
+   },
+   "discovered_date": {
+    "value": "August 21, 2024",
+    "quote": "As previously disclosed in a Current Report on Form 8-K, on August 21, 2024, Halliburton Company (the \u201cCompany\u201d) became aware that an unauthorized third party gained access to certain of its systems."
+   },
+   "what_happened": {
+    "value": "An unauthorized third party gained access to certain of its systems and exfiltrated information.",
+    "quote": "The Company believes the unauthorized third party accessed and exfiltrated information from the Company\u2019s systems."
+   },
+   "data_taken": {
+    "value": "yes",
+    "quote": "The Company believes the unauthorized third party accessed and exfiltrated information from the Company\u2019s systems."
+   },
+   "customer_data": {
+    "value": "not stated",
+    "quote": ""
+   },
+   "ransomware": {
+    "value": "not stated",
+    "quote": ""
+   },
+   "operations_disrupted": {
+    "value": "yes",
+    "quote": "The incident has caused disruptions and limitation of access to portions of the Company\u2019s business applications supporting aspects of the Company\u2019s operations and corporate functions."
+   },
+   "law_enforcement": {
+    "value": "not stated",
+    "quote": ""
+   }
+  },
+  "days_to_file": null,
+  "business_days_to_file": null,
+  "delay_from": "follow-up"
+ },
+ {
+  "company": "META MATERIALS INC.  (MMATQ)",
+  "cik": "0001431959",
+  "filed": "2024-08-01",
+  "accession": "0000950170-24-089345",
+  "items": [
+   "1.05 Material Cybersecurity Incidents",
+   "8.01 Other Events"
+  ],
+  "url": "https://www.sec.gov/Archives/edgar/data/1431959/000095017024089345/mmat-20240725.htm",
+  "facts": {
+   "incident_date": {
+    "value": "not stated",
+    "quote": ""
+   },
+   "discovered_date": {
+    "value": "July 25, 2024",
+    "quote": "On July 25, 2024, Meta Materials Inc. (the \u201cCompany\u201d) became aware that its website, email system and other related information technology (IT) systems were significantly disrupted and taken offline."
+   },
+   "what_happened": {
+    "value": "A former executive officer deliberately deactivated and canceled the renewal of the company's website, disrupting IT systems and email communications.",
+    "quote": "Upon detecting the disruption, the Company immediately began taking steps to restore, contain, and remediate the incident with internal and external cybersecurity experts, including beginning an investigation as to the cause of the disruption. On initial investigation, the Company learned that a former executive officer of the Company deliberately de-activated and cancelled the renewal of the Company\u2019s website, which significantly impacted the Company\u2019s IT systems, including delivery and receipt of electronic email communications from customers, investors and other stakeholders of the Company."
+   },
+   "data_taken": {
+    "value": "not stated",
+    "quote": ""
+   },
+   "customer_data": {
+    "value": "no",
+    "quote": "Other than the website being offline for a period of time and delayed communications through the Company\u2019s IT systems, this unauthorized action by the former executive officer does not appear to have had a material impact on the protection of the Company\u2019s intellectual property, or that there was unauthorized access to customer or stakeholder proprietary information."
+   },
+   "ransomware": {
+    "value": "not stated",
+    "quote": ""
+   },
+   "operations_disrupted": {
+    "value": "yes",
+    "quote": "On July 25, 2024, Meta Materials Inc. (the \u201cCompany\u201d) became aware that its website, email system and other related information technology (IT) systems were significantly disrupted and taken offline."
+   },
+   "law_enforcement": {
+    "value": "not stated",
+    "quote": ""
+   }
+  },
+  "days_to_file": 7,
+  "business_days_to_file": 5,
+  "delay_from": "discovered"
+ },
+ {
+  "company": "Crimson Wine Group, Ltd  (CWGL)",
+  "cik": "0001562151",
+  "filed": "2024-07-25",
+  "accession": "0001562151-24-000032",
+  "items": [
+   "1.05 Material Cybersecurity Incidents"
+  ],
+  "url": "https://www.sec.gov/Archives/edgar/data/1562151/000156215124000032/cwgl-20240725.htm",
+  "facts": {
+   "incident_date": {
+    "value": "June 30, 2024",
+    "quote": "on June 30, 2024, the Company detected a cybersecurity incident"
+   },
+   "discovered_date": {
+    "value": "June 30, 2024",
+    "quote": "on June 30, 2024, the Company detected a cybersecurity incident"
+   },
+   "what_happened": {
+    "value": "not stated",
+    "quote": ""
+   },
+   "data_taken": {
+    "value": "yes",
+    "quote": "the exfiltration of certain files, including files potentially containing sensitive personal information"
+   },
+   "customer_data": {
+    "value": "not stated",
+    "quote": ""
+   },
+   "ransomware": {
+    "value": "not stated",
+    "quote": ""
+   },
+   "operations_disrupted": {
+    "value": "yes",
+    "quote": "the Company took measures, including shutting down certain of its systems, to isolate its operations from the Internet, which resulted in disruption to the Company\u2019s business operations"
+   },
+   "law_enforcement": {
+    "value": "not stated",
+    "quote": ""
+   }
+  },
+  "days_to_file": null,
+  "business_days_to_file": null,
+  "delay_from": "follow-up"
+ },
+ {
+  "company": "BASSETT FURNITURE INDUSTRIES INC  (BSET)",
+  "cik": "0000010329",
+  "filed": "2024-07-15",
+  "accession": "0001437749-24-022743",
+  "items": [
+   "1.05 Material Cybersecurity Incidents"
+  ],
+  "url": "https://www.sec.gov/Archives/edgar/data/10329/000143774924022743/bset20240715_8k.htm",
+  "facts": {
+   "incident_date": {
+    "value": "July 10, 2024",
+    "quote": "On July 10, 2024, Bassett Furniture Industries, Incorporated (the \u201cCompany\u201d) detected unauthorized occurrences on a portion of its information technology (IT) systems."
+   },
+   "discovered_date": {
+    "value": "July 10, 2024",
+    "quote": "On July 10, 2024, Bassett Furniture Industries, Incorporated (the \u201cCompany\u201d) detected unauthorized occurrences on a portion of its information technology (IT) systems."
+   },
+   "what_happened": {
+    "value": "The threat actor disrupted the Company\u2019s business operations by encrypting some data files.",
+    "quote": "The threat actor disrupted the Company\u2019s business operations by encrypting some data files."
+   },
+   "data_taken": {
+    "value": "not stated",
+    "quote": ""
+   },
+   "customer_data": {
+    "value": "no",
+    "quote": "At this time, the Company does not believe personal information from consumers was compromised."
+   },
+   "ransomware": {
+    "value": "not stated",
+    "quote": ""
+   },
+   "operations_disrupted": {
+    "value": "yes",
+    "quote": "The Company has not been, and, as of the date of this Report is not operating its manufacturing facilities."
+   },
+   "law_enforcement": {
+    "value": "not stated",
+    "quote": ""
+   }
+  },
+  "days_to_file": 5,
+  "business_days_to_file": 3,
+  "delay_from": "discovered"
+ },
+ {
+  "company": "AT&T INC.  (T, TBB, TBC, T-PA, T-PC)",
+  "cik": "0000732717",
+  "filed": "2024-07-12",
+  "accession": "0000732717-24-000046",
+  "items": [
+   "1.05 Material Cybersecurity Incidents",
+   "9.01 Financial Statements and Exhibits"
+  ],
+  "url": "https://www.sec.gov/Archives/edgar/data/732717/000073271724000046/t-20240506.htm",
+  "facts": {
+   "incident_date": {
+    "value": "April 14 to April 25, 2024",
+    "quote": "between April 14 and April 25, 2024, exfiltrated files"
+   },
+   "discovered_date": {
+    "value": "April 19, 2024",
+    "quote": "On April 19, 2024, AT&T Inc. (\u201cAT&T\u201d) learned"
+   },
+   "what_happened": {
+    "value": "Threat actors unlawfully accessed an AT&T workspace on a third-party cloud platform and exfiltrated customer call and text interaction records.",
+    "quote": "threat actors unlawfully accessed an AT&T workspace on a third-party cloud platform and, between April 14 and April 25, 2024, exfiltrated files containing AT&T records of customer call and text interactions"
+   },
+   "data_taken": {
+    "value": "yes",
+    "quote": "exfiltrated files containing AT&T records of customer call and text interactions"
+   },
+   "customer_data": {
+    "value": "yes",
+    "quote": "records of calls and texts of nearly all of AT&T\u2019s wireless customers"
+   },
+   "ransomware": {
+    "value": "not stated",
+    "quote": ""
+   },
+   "operations_disrupted": {
+    "value": "not stated",
+    "quote": ""
+   },
+   "law_enforcement": {
+    "value": "yes",
+    "quote": "On May 9, 2024, and again on June 5, 2024, the U.S. Department of Justice determined that"
+   }
+  },
+  "days_to_file": 84,
+  "business_days_to_file": 60,
+  "delay_from": "discovered"
+ },
+ {
+  "company": "SONIC AUTOMOTIVE INC  (SAH)",
+  "cik": "0001043509",
+  "filed": "2024-07-05",
+  "accession": "0001043509-24-000060",
+  "items": [
+   "1.05 Material Cybersecurity Incidents"
+  ],
+  "url": "https://www.sec.gov/Archives/edgar/data/1043509/000104350924000060/sah-20240705.htm",
+  "facts": {
+   "incident_date": {
+    "value": "June 19, 2024",
+    "quote": "disruptions since June 19, 2024 in its access to certain information systems"
+   },
+   "discovered_date": {
+    "value": "not stated",
+    "quote": ""
+   },
+   "what_happened": {
+    "value": "not stated",
+    "quote": ""
+   },
+   "data_taken": {
+    "value": "not stated",
+    "quote": ""
+   },
+   "customer_data": {
+    "value": "not stated",
+    "quote": ""
+   },
+   "ransomware": {
+    "value": "not stated",
+    "quote": ""
+   },
+   "operations_disrupted": {
+    "value": "yes",
+    "quote": "disruptions since June 19, 2024 in its access to certain information systems"
+   },
+   "law_enforcement": {
+    "value": "not stated",
+    "quote": ""
+   }
+  },
+  "days_to_file": null,
+  "business_days_to_file": null,
+  "delay_from": "follow-up"
+ },
+ {
+  "company": "KEY TRONIC CORP  (KTCC)",
+  "cik": "0000719733",
+  "filed": "2024-05-10",
+  "accession": "0000719733-24-000015",
+  "items": [
+   "1.05 Material Cybersecurity Incidents"
+  ],
+  "url": "https://www.sec.gov/Archives/edgar/data/719733/000071973324000015/ktcc-20240506.htm",
+  "facts": {
+   "incident_date": {
+    "value": "not stated",
+    "quote": ""
+   },
+   "discovered_date": {
+    "value": "May 6, 2024",
+    "quote": "On May 6, 2024, Key Tronic Corporation (the \u201cCompany\u201d) detected unauthorized third party access to portions of its information technology (\u201cIT\u201d) systems."
+   },
+   "what_happened": {
+    "value": "Unauthorized third-party access to portions of the company's IT systems",
+    "quote": "On May 6, 2024, Key Tronic Corporation (the \u201cCompany\u201d) detected unauthorized third party access to portions of its information technology (\u201cIT\u201d) systems."
+   },
+   "data_taken": {
+    "value": "not stated",
+    "quote": ""
+   },
+   "customer_data": {
+    "value": "not stated",
+    "quote": ""
+   },
+   "ransomware": {
+    "value": "not stated",
+    "quote": ""
+   },
+   "operations_disrupted": {
+    "value": "yes",
+    "quote": "The incident has caused disruptions, and limitation of access, to portions of the Company\u2019s business applications supporting aspects of the Company\u2019s operations and corporate functions, including financial and operating reporting systems."
+   },
+   "law_enforcement": {
+    "value": "yes",
+    "quote": "notifying law enforcement."
+   }
+  },
+  "days_to_file": 4,
+  "business_days_to_file": 4,
+  "delay_from": "discovered"
+ },
+ {
+  "company": "BRANDYWINE REALTY TRUST  (BDN)",
+  "cik": "0000790816",
+  "filed": "2024-05-07",
+  "accession": "0001193125-24-133132",
+  "items": [
+   "1.05 Material Cybersecurity Incidents",
+   "5.02 Departure or Appointment of Directors or Officers"
+  ],
+  "url": "https://www.sec.gov/Archives/edgar/data/790816/000119312524133132/d824906d8k.htm",
+  "facts": {
+   "incident_date": {
+    "value": "not stated",
+    "quote": ""
+   },
+   "discovered_date": {
+    "value": "May 1, 2024",
+    "quote": "On May 1, 2024, Brandywine Realty Trust (the \u201cCompany\u201d) detected what was determined to be a cybersecurity incident"
+   },
+   "what_happened": {
+    "value": "not stated",
+    "quote": ""
+   },
+   "data_taken": {
+    "value": "yes",
+    "quote": "Although the Company ascertained that certain files were exfiltrated"
+   },
+   "customer_data": {
+    "value": "not stated",
+    "quote": ""
+   },
+   "ransomware": {
+    "value": "not stated",
+    "quote": ""
+   },
+   "operations_disrupted": {
+    "value": "yes",
+    "quote": "The incident caused disruptions to, and limitation of access to, portions of the Company\u2019s business applications supporting aspects of the Company\u2019s operations and corporate functions"
+   },
+   "law_enforcement": {
+    "value": "yes",
+    "quote": "notifying law enforcement"
+   }
+  },
+  "days_to_file": 6,
+  "business_days_to_file": 4,
+  "delay_from": "discovered"
+ },
+ {
+  "company": "DROPBOX, INC.  (DBX)",
+  "cik": "0001467623",
+  "filed": "2024-05-01",
+  "accession": "0001467623-24-000024",
+  "items": [
+   "1.05 Material Cybersecurity Incidents",
+   "7.01 Regulation FD Disclosure",
+   "9.01 Financial Statements and Exhibits"
+  ],
+  "url": "https://www.sec.gov/Archives/edgar/data/1467623/000146762324000024/dbx-20240429.htm",
+  "facts": {
+   "incident_date": {
+    "value": "April 24, 2024",
+    "quote": "Dropbox, Inc. (\u201c Dropbox \u201d or \u201c we \u201d) became aware of unauthorized access to the Dropbox Sign (formerly HelloSign) production environment."
+   },
+   "discovered_date": {
+    "value": "April 24, 2024",
+    "quote": "Dropbox, Inc. (\u201c Dropbox \u201d or \u201c we \u201d) became aware of unauthorized access to the Dropbox Sign (formerly HelloSign) production environment."
+   },
+   "what_happened": {
+    "value": "not stated",
+    "quote": ""
+   },
+   "data_taken": {
+    "value": "yes",
+    "quote": "We discovered that the threat actor had accessed data related to all users of Dropbox Sign, such as emails and usernames, in addition to general account settings."
+   },
+   "customer_data": {
+    "value": "yes",
+    "quote": "We discovered that the threat actor had accessed data related to all users of Dropbox Sign, such as emails and usernames, in addition to general account settings."
+   },
+   "ransomware": {
+    "value": "not stated",
+    "quote": ""
+   },
+   "operations_disrupted": {
+    "value": "not stated",
+    "quote": ""
+   },
+   "law_enforcement": {
+    "value": "yes",
+    "quote": "We have notified and are working with law enforcement."
+   }
+  },
+  "days_to_file": 7,
+  "business_days_to_file": 5,
+  "delay_from": "discovered"
+ },
+ {
+  "company": "Frontier Communications Parent, Inc.  (FYBR)",
+  "cik": "0000020520",
+  "filed": "2024-04-18",
+  "accession": "0001193125-24-100764",
+  "items": [
+   "1.05 Material Cybersecurity Incidents",
+   "9.01 Financial Statements and Exhibits"
+  ],
+  "url": "https://www.sec.gov/Archives/edgar/data/20520/000119312524100764/d784189d8k.htm",
+  "facts": {
+   "incident_date": {
+    "value": "not stated",
+    "quote": ""
+   },
+   "discovered_date": {
+    "value": "April 14, 2024",
+    "quote": "On April 14, 2024, Frontier Communications Parent, Inc. (the \u201cCompany\u201d) detected that a third party had gained unauthorized access to portions of its information technology environment."
+   },
+   "what_happened": {
+    "value": "A third party gained unauthorized access to portions of the company's information technology environment.",
+    "quote": "On April 14, 2024, Frontier Communications Parent, Inc. (the \u201cCompany\u201d) detected that a third party had gained unauthorized access to portions of its information technology environment."
+   },
+   "data_taken": {
+    "value": "yes",
+    "quote": "Based on the Company\u2019s investigation, it has determined that the third party was likely a cybercrime group, which gained access to, among other information, personally identifiable information."
+   },
+   "customer_data": {
+    "value": "yes",
+    "quote": "Based on the Company\u2019s investigation, it has determined that the third party was likely a cybercrime group, which gained access to, among other information, personally identifiable information."
+   },
+   "ransomware": {
+    "value": "not stated",
+    "quote": ""
+   },
+   "operations_disrupted": {
+    "value": "yes",
+    "quote": "As part of this process, the containment measures, which included shutting down certain of the Company\u2019s systems, resulted in an operational disruption that could be considered material."
+   },
+   "law_enforcement": {
+    "value": "not stated",
+    "quote": ""
+   }
+  },
+  "days_to_file": 4,
+  "business_days_to_file": 4,
+  "delay_from": "discovered"
+ },
+ {
+  "company": "ORASURE TECHNOLOGIES INC  (OSUR)",
+  "cik": "0001116463",
+  "filed": "2024-04-12",
+  "accession": "0001193125-24-094797",
+  "items": [
+   "1.05 Material Cybersecurity Incidents",
+   "7.01 Regulation FD Disclosure",
+   "9.01 Financial Statements and Exhibits"
+  ],
+  "url": "https://www.sec.gov/Archives/edgar/data/1116463/000119312524094797/d825009d8k.htm",
+  "facts": {
+   "incident_date": {
+    "value": "not stated",
+    "quote": ""
+   },
+   "discovered_date": {
+    "value": "March 27, 2024",
+    "quote": "On or about March 27, 2024, OraSure Technologies, Inc. (the \u201cCompany\u201d) became aware of a cybersecurity incident"
+   },
+   "what_happened": {
+    "value": "An unauthorized third party gained access to the company's data from certain information systems",
+    "quote": "an unauthorized third party gained access to Company data from certain information systems"
+   },
+   "data_taken": {
+    "value": "yes",
+    "quote": "Although the Company ascertained that certain files were exfiltrated"
+   },
+   "customer_data": {
+    "value": "not stated",
+    "quote": ""
+   },
+   "ransomware": {
+    "value": "not stated",
+    "quote": ""
+   },
+   "operations_disrupted": {
+    "value": "no",
+    "quote": "As of the date hereof, the incident has not had a material impact on the Company\u2019s operations"
+   },
+   "law_enforcement": {
+    "value": "yes",
+    "quote": "notified law enforcement"
+   }
+  },
+  "days_to_file": 16,
+  "business_days_to_file": 12,
+  "delay_from": "discovered"
+ },
+ {
+  "company": "B. Riley Financial, Inc.  (RILY, RILYG, RILYK, RILYL, RILYM, RILYN, RILYP, RILYT, RILYZ)",
+  "cik": "0001464790",
+  "filed": "2024-04-08",
+  "accession": "0001213900-24-031252",
+  "items": [
+   "1.05 Material Cybersecurity Incidents"
+  ],
+  "url": "https://www.sec.gov/Archives/edgar/data/1464790/000121390024031252/ea0203500-8k_briley.htm",
+  "facts": {
+   "incident_date": {
+    "value": "not stated",
+    "quote": ""
+   },
+   "discovered_date": {
+    "value": "April 5, 2024",
+    "quote": "On April 5, 2024, Targus International, LLC and certain affiliates (collectively, \u201cTargus\u201d), each of which is an indirect subsidiary of B. Riley Financial, Inc. (the \u201cCompany\u201d), discovered that a threat actor gained unauthorized access to certain of Targus\u2019 file systems."
+   },
+   "what_happened": {
+    "value": "A threat actor gained unauthorized access to Targus' file systems.",
+    "quote": "On April 5, 2024, Targus International, LLC and certain affiliates (collectively, \u201cTargus\u201d), each of which is an indirect subsidiary of B. Riley Financial, Inc. (the \u201cCompany\u201d), discovered that a threat actor gained unauthorized access to certain of Targus\u2019 file systems."
+   },
+   "data_taken": {
+    "value": "not stated",
+    "quote": ""
+   },
+   "customer_data": {
+    "value": "not stated",
+    "quote": ""
+   },
+   "ransomware": {
+    "value": "not stated",
+    "quote": ""
+   },
+   "operations_disrupted": {
+    "value": "yes",
+    "quote": "proactive containment measures to disrupt unauthorized access resulted in a temporary interruption in the business operations of the Targus network."
+   },
+   "law_enforcement": {
+    "value": "yes",
+    "quote": "Targus has notified relevant regulatory authorities and will work with law enforcement with respect to the unauthorized access to information."
+   }
+  },
+  "days_to_file": 3,
+  "business_days_to_file": 1,
+  "delay_from": "discovered"
+ },
+ {
+  "company": "RADIANT LOGISTICS, INC  (RLGT)",
+  "cik": "0001171155",
+  "filed": "2024-03-20",
+  "accession": "0000950170-24-033954",
+  "items": [
+   "1.05 Material Cybersecurity Incidents"
+  ],
+  "url": "https://www.sec.gov/Archives/edgar/data/1171155/000095017024033954/rlgt-20240319.htm",
+  "facts": {
+   "incident_date": {
+    "value": "not stated",
+    "quote": ""
+   },
+   "discovered_date": {
+    "value": "March 14, 2024",
+    "quote": "On or about March 14, 2024, through its information technology systems monitoring tools, Radiant Logistics, Inc. (the \u201cCompany\u201d) detected what was determined to be the initial stages of a cybersecurity incident related to its Canadian operations."
+   },
+   "what_happened": {
+    "value": "not stated",
+    "quote": ""
+   },
+   "data_taken": {
+    "value": "not stated",
+    "quote": ""
+   },
+   "customer_data": {
+    "value": "yes",
+    "quote": "service delays for customers in Canada"
+   },
+   "ransomware": {
+    "value": "not stated",
+    "quote": ""
+   },
+   "operations_disrupted": {
+    "value": "yes",
+    "quote": "service delays for customers in Canada"
+   },
+   "law_enforcement": {
+    "value": "not stated",
+    "quote": ""
+   }
+  },
+  "days_to_file": 6,
+  "business_days_to_file": 4,
+  "delay_from": "discovered"
+ },
+ {
+  "company": "MARINEMAX INC  (HZO)",
+  "cik": "0001057060",
+  "filed": "2024-03-12",
+  "accession": "0000950170-24-030041",
+  "items": [
+   "1.05 Material Cybersecurity Incidents"
+  ],
+  "url": "https://www.sec.gov/Archives/edgar/data/1057060/000095017024030041/hzo-20240310.htm",
+  "facts": {
+   "incident_date": {
+    "value": "not stated",
+    "quote": ""
+   },
+   "discovered_date": {
+    "value": "not stated",
+    "quote": ""
+   },
+   "what_happened": {
+    "value": "A third party gained unauthorized access to portions of the company's information environment",
+    "quote": "a third party gained unauthorized access to portions of its information environment"
+   },
+   "data_taken": {
+    "value": "not stated",
+    "quote": ""
+   },
+   "customer_data": {
+    "value": "not stated",
+    "quote": ""
+   },
+   "ransomware": {
+    "value": "not stated",
+    "quote": ""
+   },
+   "operations_disrupted": {
+    "value": "yes",
+    "quote": "containment measures resulted in some disruption to a portion of the Company\u2019s business"
+   },
+   "law_enforcement": {
+    "value": "yes",
+    "quote": "has notified law enforcement authorities"
+   }
+  },
+  "days_to_file": null,
+  "business_days_to_file": null,
+  "delay_from": null
+ },
+ {
+  "company": "Federal Home Loan Bank of New York",
+  "cik": "0001329842",
+  "filed": "2024-03-01",
+  "accession": "0001654954-24-002505",
+  "items": [
+   "1.05 Material Cybersecurity Incidents"
+  ],
+  "url": "https://www.sec.gov/Archives/edgar/data/1329842/000165495424002505/fhlbny_8k.htm",
+  "facts": {
+   "incident_date": {
+    "value": "not stated",
+    "quote": ""
+   },
+   "discovered_date": {
+    "value": "February 21, 2024",
+    "quote": "On February 21, 2024, the Federal Home Loan Bank of New York (\u201cBank\u201d), through its operational controls, detected unknown persons attempting to fraudulently obtain funds from the Bank (the \u201cincident\u201d)."
+   },
+   "what_happened": {
+    "value": "Unknown persons attempted to fraudulently obtain funds from the Bank through a compromised fourth-party vendor.",
+    "quote": "the Federal Home Loan Bank of New York (\u201cBank\u201d), through its operational controls, detected unknown persons attempting to fraudulently obtain funds from the Bank (the \u201cincident\u201d)."
+   },
+   "data_taken": {
+    "value": "not stated",
+    "quote": ""
+   },
+   "customer_data": {
+    "value": "not stated",
+    "quote": ""
+   },
+   "ransomware": {
+    "value": "not stated",
+    "quote": ""
+   },
+   "operations_disrupted": {
+    "value": "no",
+    "quote": "As of the date of this filing, the incident has not had a material impact on the Bank\u2019s operations, and the Bank believes the incident will not materially impact the Bank\u2019s financial condition or results of operations."
+   },
+   "law_enforcement": {
+    "value": "not stated",
+    "quote": ""
+   }
+  },
+  "days_to_file": 9,
+  "business_days_to_file": 7,
+  "delay_from": "discovered"
+ },
+ {
+  "company": "Cencora, Inc.  (COR)",
+  "cik": "0001140859",
+  "filed": "2024-02-27",
+  "accession": "0001104659-24-028288",
+  "items": [
+   "1.05 Material Cybersecurity Incidents"
+  ],
+  "url": "https://www.sec.gov/Archives/edgar/data/1140859/000110465924028288/tm247267d1_8k.htm",
+  "facts": {
+   "incident_date": {
+    "value": "not stated",
+    "quote": ""
+   },
+   "discovered_date": {
+    "value": "February 21, 2024",
+    "quote": "On February 21, 2024, Cencora, Inc. (the \u201cCompany\u201d), learned that data from its information systems had been exfiltrated"
+   },
+   "what_happened": {
+    "value": "Data was exfiltrated from the company's information systems, some of which may contain personal information",
+    "quote": "data from its information systems had been exfiltrated, some of which may contain personal information"
+   },
+   "data_taken": {
+    "value": "yes",
+    "quote": "data from its information systems had been exfiltrated, some of which may contain personal information"
+   },
+   "customer_data": {
+    "value": "not stated",
+    "quote": ""
+   },
+   "ransomware": {
+    "value": "not stated",
+    "quote": ""
+   },
+   "operations_disrupted": {
+    "value": "no",
+    "quote": "As of the date of this filing, the incident has not had a material impact on the Company\u2019s operations, and its information systems continue to be operational"
+   },
+   "law_enforcement": {
+    "value": "yes",
+    "quote": "the Company immediately took containment steps and commenced an investigation with the assistance of law enforcement"
+   }
+  },
+  "days_to_file": 6,
+  "business_days_to_file": 4,
+  "delay_from": "discovered"
+ },
+ {
+  "company": "UNITEDHEALTH GROUP INC  (UNH)",
+  "cik": "0000731766",
+  "filed": "2024-02-22",
+  "accession": "0000731766-24-000045",
+  "items": [
+   "1.05 Material Cybersecurity Incidents"
+  ],
+  "url": "https://www.sec.gov/Archives/edgar/data/731766/000073176624000045/unh-20240221.htm",
+  "facts": {
+   "incident_date": {
+    "value": "not stated",
+    "quote": ""
+   },
+   "discovered_date": {
+    "value": "February 21, 2024",
+    "quote": "On February 21, 2024, UnitedHealth Group (the \u201cCompany\u201d) identified a suspected nation-state associated cyber security threat actor had gained access to some of the Change Healthcare information technology systems."
+   },
+   "what_happened": {
+    "value": "A nation-state associated cyber security threat actor gained access to some of the Change Healthcare information technology systems.",
+    "quote": "On February 21, 2024, UnitedHealth Group (the \u201cCompany\u201d) identified a suspected nation-state associated cyber security threat actor had gained access to some of the Change Healthcare information technology systems."
+   },
+   "data_taken": {
+    "value": "not stated",
+    "quote": ""
+   },
+   "customer_data": {
+    "value": "not stated",
+    "quote": ""
+   },
+   "ransomware": {
+    "value": "not stated",
+    "quote": ""
+   },
+   "operations_disrupted": {
+    "value": "yes",
+    "quote": "The Company is working diligently to restore those systems and resume normal operations as soon as possible, but cannot estimate the duration or extent of the disruption at this time."
+   },
+   "law_enforcement": {
+    "value": "not stated",
+    "quote": ""
+   }
+  },
+  "days_to_file": 1,
+  "business_days_to_file": 1,
+  "delay_from": "discovered"
+ },
+ {
+  "company": "PRUDENTIAL FINANCIAL INC  (PFH, PRH, PRS, PRU)",
+  "cik": "0001137774",
+  "filed": "2024-02-13",
+  "accession": "0001193125-24-033753",
+  "items": [
+   "1.05 Material Cybersecurity Incidents"
+  ],
+  "url": "https://www.sec.gov/Archives/edgar/data/1137774/000119312524033753/d770643d8k.htm",
+  "facts": {
+   "incident_date": {
+    "value": "February 4, 2024",
+    "quote": "beginning February 4, 2024, a threat actor had gained unauthorized access to certain of our systems"
+   },
+   "discovered_date": {
+    "value": "not stated",
+    "quote": ""
+   },
+   "what_happened": {
+    "value": "A threat actor gained unauthorized access to certain systems and accessed administrative and user data from information technology systems and a small percentage of user accounts associated with employees and contractors",
+    "quote": "we believe that the threat actor, who we suspect to be a cybercrime group, accessed Company administrative and user data from certain information technology systems and a small percentage of Company user accounts associated with employees and contractors"
+   },
+   "data_taken": {
+    "value": "yes",
+    "quote": "we believe that the threat actor, who we suspect to be a cybercrime group, accessed Company administrative and user data from certain information technology systems and a small percentage of Company user accounts associated with employees and contractors"
+   },
+   "customer_data": {
+    "value": "no",
+    "quote": "we do not have any evidence that the threat actor has taken customer or client data"
+   },
+   "ransomware": {
+    "value": "not stated",
+    "quote": ""
+   },
+   "operations_disrupted": {
+    "value": "no",
+    "quote": "As of the date of this Report, the incident has not had a material impact on the Company\u2019s operations"
+   },
+   "law_enforcement": {
+    "value": "yes",
+    "quote": "We have reported this matter to relevant law enforcement"
+   }
+  },
+  "days_to_file": 9,
+  "business_days_to_file": 7,
+  "delay_from": "incident"
+ },
+ {
+  "company": "SouthState Corp  (SSB)",
+  "cik": "0000764038",
+  "filed": "2024-02-09",
+  "accession": "0000950103-24-002017",
+  "items": [
+   "1.05 Material Cybersecurity Incidents"
+  ],
+  "url": "https://www.sec.gov/Archives/edgar/data/764038/000095010324002017/dp206600_8k.htm",
+  "facts": {
+   "incident_date": {
+    "value": "not stated",
+    "quote": ""
+   },
+   "discovered_date": {
+    "value": "February 6, 2024",
+    "quote": "SouthState Bank, N.A., (the \"Company\") detected what was determined to be a cybersecurity incident on February 6, 2024."
+   },
+   "what_happened": {
+    "value": "Unauthorized activity was detected and the company took measures to disrupt it.",
+    "quote": "the Company initiated its incident response and business continuity protocols and began taking measures to disrupt the unauthorized activity."
+   },
+   "data_taken": {
+    "value": "not stated",
+    "quote": ""
+   },
+   "customer_data": {
+    "value": "not stated",
+    "quote": ""
+   },
+   "ransomware": {
+    "value": "not stated",
+    "quote": ""
+   },
+   "operations_disrupted": {
+    "value": "yes",
+    "quote": "proactively took measures to isolate parts of its network, which resulted in some disruption to the Company's business processes."
+   },
+   "law_enforcement": {
+    "value": "yes",
+    "quote": "Banking regulators and law enforcement have been notified."
+   }
+  },
+  "days_to_file": 3,
+  "business_days_to_file": 3,
+  "delay_from": "discovered"
+ },
+ {
+  "company": "Hewlett Packard Enterprise Co  (HPE)",
+  "cik": "0001645590",
+  "filed": "2024-01-24",
+  "accession": "0001645590-24-000009",
+  "items": [
+   "1.05 Material Cybersecurity Incidents"
+  ],
+  "url": "https://www.sec.gov/Archives/edgar/data/1645590/000164559024000009/hpe-20240119.htm",
+  "facts": {
+   "incident_date": {
+    "value": "May 2023",
+    "quote": "we now believe that the threat actor accessed and exfiltrated data beginning in May 2023"
+   },
+   "discovered_date": {
+    "value": "December 12, 2023",
+    "quote": "On December 12, 2023, Hewlett Packard Enterprise Company (the \u201cCompany,\u201d \u201cHPE,\u201d or \u201cwe\u201d) was notified"
+   },
+   "what_happened": {
+    "value": "not stated",
+    "quote": ""
+   },
+   "data_taken": {
+    "value": "yes",
+    "quote": "we now believe that the threat actor accessed and exfiltrated data beginning in May 2023"
+   },
+   "customer_data": {
+    "value": "not stated",
+    "quote": ""
+   },
+   "ransomware": {
+    "value": "not stated",
+    "quote": ""
+   },
+   "operations_disrupted": {
+    "value": "no",
+    "quote": "As of the date of this filing, the incident has not had a material impact on the Company\u2019s operations"
+   },
+   "law_enforcement": {
+    "value": "yes",
+    "quote": "We have notified and are cooperating with law enforcement"
+   }
+  },
+  "days_to_file": 43,
+  "business_days_to_file": 31,
+  "delay_from": "discovered"
+ },
+ {
+  "company": "MICROSOFT CORP  (MSFT)",
+  "cik": "0000789019",
+  "filed": "2024-01-19",
+  "accession": "0001193125-24-011295",
+  "items": [
+   "1.05 Material Cybersecurity Incidents",
+   "7.01 Regulation FD Disclosure",
+   "9.01 Financial Statements and Exhibits"
+  ],
+  "url": "https://www.sec.gov/Archives/edgar/data/789019/000119312524011295/d708866d8k.htm",
+  "facts": {
+   "incident_date": {
+    "value": "late November 2023",
+    "quote": "beginning in late November 2023"
+   },
+   "discovered_date": {
+    "value": "January 12, 2024",
+    "quote": "Material Cybersecurity Incidents On January 12, 2024, Microsoft (the \u201cCompany\u201d or \u201cwe\u201d) detected that beginning in late November 2023, a nation-state associated threat actor had gained access to and exfiltrated information from a very small percentage of employee email accounts including members of "
+   },
+   "what_happened": {
+    "value": "not stated",
+    "quote": ""
+   },
+   "data_taken": {
+    "value": "yes",
+    "quote": "a nation-state associated threat actor had gained access to and exfiltrated information"
+   },
+   "customer_data": {
+    "value": "not stated",
+    "quote": ""
+   },
+   "ransomware": {
+    "value": "not stated",
+    "quote": ""
+   },
+   "operations_disrupted": {
+    "value": "no",
+    "quote": "As of the date of this filing, the incident has not had a material impact on the Company\u2019s operations."
+   },
+   "law_enforcement": {
+    "value": "yes",
+    "quote": "We have notified and are working with law enforcement."
+   }
+  },
+  "days_to_file": 7,
+  "business_days_to_file": 5,
+  "delay_from": "discovered"
+ },
+ {
+  "company": "First American Financial Corp  (FAF)",
+  "cik": "0001472787",
+  "filed": "2023-12-22",
+  "accession": "0000950170-23-072513",
+  "items": [
+   "1.05 Material Cybersecurity Incidents",
+   "9.01 Financial Statements and Exhibits"
+  ],
+  "url": "https://www.sec.gov/Archives/edgar/data/1472787/000095017023072513/faf-20231220.htm",
+  "facts": {
+   "incident_date": {
+    "value": "not stated",
+    "quote": ""
+   },
+   "discovered_date": {
+    "value": "not stated",
+    "quote": ""
+   },
+   "what_happened": {
+    "value": "not stated",
+    "quote": ""
+   },
+   "data_taken": {
+    "value": "not stated",
+    "quote": ""
+   },
+   "customer_data": {
+    "value": "not stated",
+    "quote": ""
+   },
+   "ransomware": {
+    "value": "not stated",
+    "quote": ""
+   },
+   "operations_disrupted": {
+    "value": "yes",
+    "quote": "The Company is working diligently to restore those systems and resume normal operations as soon as possible, but cannot estimate the duration or extent of the disruption at this time."
+   },
+   "law_enforcement": {
+    "value": "yes",
+    "quote": "The Company has retained leading experts, is working with law enforcement and notified certain regulatory authorities."
+   }
+  },
+  "days_to_file": null,
+  "business_days_to_file": null,
+  "delay_from": null
+ },
+ {
+  "company": "V F CORP  (VFC)",
+  "cik": "0000103379",
+  "filed": "2023-12-18",
+  "accession": "0000950123-23-011228",
+  "items": [
+   "1.05 Material Cybersecurity Incidents"
+  ],
+  "url": "https://www.sec.gov/Archives/edgar/data/103379/000095012323011228/d659095d8k.htm",
+  "facts": {
+   "incident_date": {
+    "value": "not stated",
+    "quote": ""
+   },
+   "discovered_date": {
+    "value": "December 13, 2023",
+    "quote": "On December 13, 2023, VF Corporation (\u201cVF\u201d or the \u201cCompany\u201d) detected unauthorized occurrences on a portion of its information technology (IT) systems."
+   },
+   "what_happened": {
+    "value": "The threat actor encrypted some IT systems and stole data from the Company, including personal data.",
+    "quote": "The threat actor disrupted the Company\u2019s business operations by encrypting some IT systems, and stole data from the Company, including personal data."
+   },
+   "data_taken": {
+    "value": "yes",
+    "quote": "The threat actor disrupted the Company\u2019s business operations by encrypting some IT systems, and stole data from the Company, including personal data."
+   },
+   "customer_data": {
+    "value": "yes",
+    "quote": "The threat actor disrupted the Company\u2019s business operations by encrypting some IT systems, and stole data from the Company, including personal data."
+   },
+   "ransomware": {
+    "value": "not stated",
+    "quote": ""
+   },
+   "operations_disrupted": {
+    "value": "yes",
+    "quote": "VF is experiencing certain operational disruptions. Consumers are able to place orders on most of the brand e-commerce sites globally, however, the Company\u2019s ability to fulfill orders is currently impacted."
+   },
+   "law_enforcement": {
+    "value": "yes",
+    "quote": "The Company, along with its external cybersecurity experts, continues to work diligently to respond to and mitigate the impact from the incident, and has notified and is cooperating with federal law enforcement."
+   }
+  },
+  "days_to_file": 5,
+  "business_days_to_file": 3,
+  "delay_from": "discovered"
+ }
+]

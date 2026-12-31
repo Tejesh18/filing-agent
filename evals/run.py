@@ -16,6 +16,7 @@ import sys
 import time
 from pathlib import Path
 
+from filing_agent import load_env
 from filing_agent.graph import ask, build
 
 HERE = Path(__file__).parent
@@ -36,9 +37,16 @@ JSON_BLOB = re.compile(r"\{[^{}]*\}")
 REAL_LINK = re.compile(r"https://www\.sec\.gov/Archives/edgar/data/\d+/\d{18}/")
 
 
-def score(case: dict, answer: str) -> bool:
-    """Strict: pasted tool output doesn't count as an answer, and only real EDGAR archive links count as citations."""
+def score(case: dict, answer: str, quotes: list | None = None) -> bool:
+    """Strict: pasted tool output doesn't count as an answer, and only real EDGAR archive links count as citations.
+    event cases (8-K questions): cite that exact filing, state every required fact, and every quote must be verified
+    word for word against the filing."""
     answer = JSON_BLOB.sub(" ", answer)
+    if case["kind"] == "event":
+        low = answer.lower()
+        return (case["accession"].replace("-", "") in answer.replace("-", "")
+                and all(any(t.lower() in low for t in group) for group in case["must"])
+                and bool(quotes) and all(q["verified"] for q in quotes))
     if case["kind"] == "citation":
         return bool(REAL_LINK.search(answer)) and ('"' in answer or "“" in answer)
     exp, tol = case["expected"], case["tolerance"]
@@ -48,6 +56,7 @@ def score(case: dict, answer: str) -> bool:
 
 
 def main() -> None:
+    load_env()
     prefixes = sys.argv[1:]
     cases = [json.loads(l) for l in (HERE / "cases.jsonl").read_text().splitlines() if l.strip()]
     cases = [c for c in cases if not prefixes or any(c["id"].startswith(p) for p in prefixes)]
@@ -57,10 +66,10 @@ def main() -> None:
         t0 = time.time()
         try:
             r = ask(c["question"], graph)
-            ans, calls, tok = r["answer"], r["tool_calls"], r["tokens"]
+            ans, calls, tok, quotes = r["answer"], r["tool_calls"], r["tokens"], r.get("quotes", [])
         except Exception as e:  # noqa: BLE001 - one failure never stops the run
-            ans, calls, tok = f"ERROR: {e.__class__.__name__}: {e}", [], 0
-        row = {"id": c["id"], "kind": c["kind"], "correct": score(c, ans),
+            ans, calls, tok, quotes = f"ERROR: {e.__class__.__name__}: {e}", [], 0, []
+        row = {"id": c["id"], "kind": c["kind"], "correct": score(c, ans, quotes), "quotes": quotes,
                "cited": bool(REAL_LINK.search(ans)), "tool_calls": len(calls),
                "tokens": tok, "seconds": round(time.time() - t0, 1), "answer": ans}
         rows.append(row)

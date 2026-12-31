@@ -59,10 +59,12 @@ def get_financial_metric(cik: str, metric: str, fiscal_year: int) -> str:
 
 
 @tool
-def list_filings(cik: str, form: str = "10-K", limit: int = 3) -> str:
-    """The company's most recent filings of one type (10-K, 10-Q, 8-K), newest first, with document URLs."""
+def list_filings(cik: str, form: str = "10-K", limit: int = 3, item: str = "") -> str:
+    """The company's most recent filings of one type (10-K, 10-Q, 8-K), newest first, with document URLs.
+    8-Ks list their items, e.g. "1.05 Material Cybersecurity Incidents", "2.02 Results of Operations",
+    "5.02 Departure or Appointment of Directors or Officers". item="1.05" keeps only 8-Ks reporting that item."""
     try:
-        return _ok(sec.filings(cik, form, int(limit)))
+        return _ok(sec.filings(cik, form, int(limit), item))
     except Exception as e:  # noqa: BLE001
         return _ok({"error": f"SEC request failed: {e.__class__.__name__}"})
 
@@ -78,6 +80,21 @@ def search_filing(url: str, query: str) -> str:
     except Exception as e:  # noqa: BLE001
         return _ok({"error": f"could not read the filing: {e.__class__.__name__}"})
     return _ok({"url": url, "passages": passages} if passages else {"error": "no passage matches that query"})
+
+
+@tool
+def search_all_companies(query: str, start_date: str = "", end_date: str = "", item: str = "", form: str = "8-K") -> str:
+    """Find filings from ANY company that contain a phrase (EDGAR full-text search), newest first.
+    Use it for questions across companies, e.g. "which companies disclosed cybersecurity incidents in 2026":
+    query="cybersecurity incident", item="1.05". Dates are YYYY-MM-DD. Returns company, date, items and URL.
+    NOT for one named company: use find_company and list_filings for that. Every word of query must appear in the
+    filing, so keep it short (filings vary: "cyber intrusion", "cybersecurity incident"); item="1.05" alone with
+    query="cyber" finds incident filings."""
+    try:
+        rows = sec.search_all(query, form, start_date, end_date, item)
+    except Exception as e:  # noqa: BLE001
+        return _ok({"error": f"SEC search failed: {e.__class__.__name__}: {e}"})
+    return _ok({"count": len(rows), "filings": rows[:40]} if rows else {"error": "no filings match"})
 
 
 def _metric(cik: str, metric: str, year: int):
@@ -141,4 +158,7 @@ def calculator(expression: str) -> str:
         return _ok({"error": f"bad expression: {e}"})
 
 
+# search_all_companies is kept out of the agent's tools: the 8B model picked it for one-company questions and then
+# found nothing (EFTS needs every word, and filings say "cyber intrusion" as often as "cybersecurity incident").
+# Cross-company questions are answered by the Item 1.05 dataset (filing_agent.cyber) instead.
 TOOLS = [find_company, get_financial_metric, financial_ratio, list_filings, search_filing, calculator]
