@@ -1,0 +1,41 @@
+name: wire (cloud fallback)
+# Every 5 minutes: if the main watcher (a Mac running filing_agent.wire --watch --push) hasn't published for
+# 10 minutes, do one pass in the cloud with Groq so the wire never goes quiet.
+on:
+  schedule:
+    - cron: "*/5 * * * *"
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: wire
+  cancel-in-progress: false
+jobs:
+  wire:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - name: Is the main watcher alive?
+        id: alive
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          last=$(gh api "repos/${{ github.repository }}/contents/wire.json?ref=wire-data" -H "Accept: application/vnd.github.raw" | jq -r .checked_at || echo "")
+          age=$(( $(date +%s) - $(date -d "${last:-1970-01-01}" +%s) ))
+          echo "last publish $last ($age s ago)"
+          if [ "$age" -lt 600 ] && [ "${{ github.event_name }}" != "workflow_dispatch" ]; then echo "run=no" >> "$GITHUB_OUTPUT"; else echo "run=yes" >> "$GITHUB_OUTPUT"; fi
+      - uses: actions/checkout@v4
+        if: steps.alive.outputs.run == 'yes'
+      - uses: astral-sh/setup-uv@v5
+        if: steps.alive.outputs.run == 'yes'
+      - name: One pass over EDGAR
+        if: steps.alive.outputs.run == 'yes'
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
+          SEC_USER_AGENT: ${{ secrets.SEC_USER_AGENT }}
+          FILING_AGENT_MODEL: groq
+        run: |
+          if [ -z "$GROQ_API_KEY" ] || [ -z "$SEC_USER_AGENT" ]; then echo "GROQ_API_KEY / SEC_USER_AGENT secrets not set; skipping"; exit 0; fi
+          uv sync --no-install-package mlx-lm --no-install-package mlx --no-install-package mlx-metal
+          uv run --no-sync python -m filing_agent.wire --once --push --heartbeat

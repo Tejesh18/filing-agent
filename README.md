@@ -10,8 +10,10 @@ Ask a question about any U.S. public company and get an answer from its SEC fili
 against the SEC's own XBRL data and every quote checked word for word against the filing. It runs **fully local**
 on Apple Silicon (Qwen3-8B via MLX, no API key) or on Groq / Claude with one environment variable.
 
-**Live: [Cyber 8-K Tracker](https://tejesh18.github.io/filing-agent/)**, every material cybersecurity incident a
-public company has reported to the SEC, built with this tool.
+**Live: [8-K Wire](https://tejesh18.github.io/filing-agent/)**: an agent built on this tool watches every Form 8-K
+as it lands on EDGAR and writes up the ones that matter (breaches, bankruptcies, CEO and CFO exits, layoffs,
+restatements, takeovers) within minutes, every fact quoted from the filing. Plus a
+[tracker of every material cyber incident](https://tejesh18.github.io/filing-agent/cyber/) since the SEC rule began.
 
 ```
 $ uv run filing-agent "What was NVIDIA's net profit margin in fiscal 2025?"
@@ -25,6 +27,25 @@ Source: [NVIDIA 10-K filing for fiscal 2025](https://www.sec.gov/Archives/edgar/
 **Results (25 questions, strict scoring, local Qwen3-8B):** accuracy went from **84% → 96%** and real citations
 from **20% → 80%** over three versions, each driven by what the evals showed was failing.
 
+## The 8-K wire
+
+Public companies file a Form 8-K within four business days of a major event, and EDGAR's live feed lists each one
+with its item numbers. `filing_agent.wire` polls that feed every minute, scores each filing by item (1.05 cyber
+incident, 1.03 bankruptcy, 4.02 restatement, 5.02 executive change, 2.05 layoffs, 5.01 change of control...) and by
+company size, and reads only the ones worth a reader's time. An executive change counts only when a CEO or CFO is
+leaving or being replaced. The model writes a headline, a short summary and two to four facts; each fact's quote is
+matched against the filing, and if it's a close paraphrase the filing's own sentence is shown instead. A model claim
+with no matching sentence is dropped, and the model is never asked about a filing whose text couldn't be read.
+
+```
+uv run python -m filing_agent.wire --once       # one pass over the live feed
+uv run python -m filing_agent.wire --backfill   # the last few days
+uv run python -m filing_agent.wire --watch --push   # run it live, publishing to the wire-data branch
+```
+
+To keep it running on a Mac: `sed "s|__REPO__|$PWD|g" scripts/wire.plist > ~/Library/LaunchAgents/io.github.tejesh18.filing-wire.plist`
+then `launchctl load ~/Library/LaunchAgents/io.github.tejesh18.filing-wire.plist`.
+
 ## Every material cyber incident on Form 8-K
 
 Since 18 December 2023, a public company must file an 8-K under **Item 1.05** within four business days of deciding
@@ -32,7 +53,7 @@ a cyber incident is material. `filing_agent.cyber` finds every such filing with 
 model read each Item 1.05 section, and keeps a fact only if the model's supporting quote appears **word for word** in
 the filing.
 
-**[Browse all 62 filings →](https://tejesh18.github.io/filing-agent/)** (hover any value to see its quote)
+**[Browse all 62 filings →](https://tejesh18.github.io/filing-agent/cyber/)** (open any filing to see each fact's quote)
 
 - 35 filings say when the company discovered the incident; the median time from discovery to filing was
   **5 business days**, and 15 filed within four.
@@ -42,7 +63,7 @@ the filing.
   and kept out of the median.
 
 ```
-uv run python -m filing_agent.cyber           # rebuild data/cyber_8k.json and docs/index.html
+uv run python -m filing_agent.cyber           # rebuild data/cyber_8k.json and docs/cyber/cyber_8k.json
 uv run python -m filing_agent.cyber --redate  # recount delays without re-reading
 ```
 

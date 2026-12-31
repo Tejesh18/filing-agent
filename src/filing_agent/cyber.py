@@ -21,7 +21,7 @@ from . import load_env, sec
 
 ROOT = Path(__file__).resolve().parents[2]
 OUT_JSON = ROOT / "data" / "cyber_8k.json"
-OUT_HTML = ROOT / "docs" / "index.html"
+OUT_HTML = ROOT / "docs" / "cyber" / "index.html"
 RULE_START = "2023-12-18"
 
 PROMPT = """Below is the Item 1.05 section of a company's Form 8-K about a cybersecurity incident.

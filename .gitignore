@@ -3,3 +3,10 @@ __pycache__/
 .env
 data/cache/
 evals/results/
+data/wire.json
+data/wire_seen.json
+data/wire_stats.json
+data/wire.log
+data/company_tickers.json
+docs/wire.json
+docs/wire.xml

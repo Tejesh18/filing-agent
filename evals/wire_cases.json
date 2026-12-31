@@ -1,0 +1,81 @@
+[
+ {
+  "accession": "0001652044-26-000091",
+  "cik": "1652044",
+  "company": "Alphabet Inc.",
+  "category": "Cyber incident",
+  "headline_any": [
+   "Alphabet",
+   "Google"
+  ],
+  "headline_none": [
+   "compromis",
+   "stolen",
+   "weights",
+   "hack"
+  ],
+  "note": "Code from two Gemini models copied from a test environment; no sign customer/user/training data accessed"
+ },
+ {
+  "accession": "0001628280-26-081217",
+  "company": "Abacus Global Management, Inc.",
+  "category": "Restatement",
+  "headline_any": [
+   "restat",
+   "no longer be relied",
+   "non-reliance"
+  ],
+  "headline_none": [
+   "fraud"
+  ]
+ },
+ {
+  "accession": "0001213900-26-132781",
+  "company": "CID Holdco, Inc.",
+  "category": "Bankruptcy",
+  "headline_any": [
+   "bankrupt",
+   "Chapter 7"
+  ],
+  "headline_none": [
+   "Chapter 11"
+  ]
+ },
+ {
+  "accession": "0001193125-26-510744",
+  "company": "Leslie's, Inc.",
+  "category": "Bankruptcy",
+  "headline_any": [
+   "plan",
+   "confirm",
+   "emerg",
+   "effective"
+  ],
+  "headline_none": [
+   "files for bankruptcy",
+   "files chapter 11"
+  ],
+  "note": "the news is the confirmed plan, not the September filing"
+ },
+ {
+  "accession": "0001213900-26-134057",
+  "company": "VARONIS SYSTEMS INC",
+  "category": "Change of control",
+  "headline_any": [
+   "merger",
+   "acqui",
+   "complet"
+  ],
+  "headline_none": []
+ },
+ {
+  "accession": "0001174947-26-001068",
+  "company": "NI Holdings, Inc.",
+  "category": "Leadership change",
+  "headline_any": [
+   "CEO",
+   "Chief Executive"
+  ],
+  "headline_none": []
+ }
+]
